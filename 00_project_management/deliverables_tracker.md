@@ -35,7 +35,7 @@ Status values: `Not started`, `In progress`, `Blocked`, `Ready for review`, `Acc
 | D29 | Workshop risk register | 0–8 | In progress | Initialized; review at every gate |
 | D30 | Project deliverables tracker | 0–8 | In progress | Initialized; update after material changes |
 | D31 | Post-workshop reference materials | 6/8 | Not started | Curated, licensed, and mapped to learning outcomes |
-| D32 | Portable project handoff package | 0/8 | Ready for review | GitHub baseline, complete context guide, source inventory, transfer checklist, and passing verification script |
+| D32 | Portable project handoff package | 0/8 | Accepted | Published GitHub baseline, complete context guide, source inventory, transfer checklist, and passing verification script |
 
 ## Control note
 

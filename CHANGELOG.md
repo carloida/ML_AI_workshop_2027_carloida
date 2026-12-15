@@ -11,6 +11,7 @@ All notable project changes are recorded here. Dates use Asia/Singapore time.
 - Added a PowerShell verification script that checks repository controls, master-brief integrity, optional source-folder completeness, and common tracked-secret filenames.
 - Recorded GitHub portability, source-material handling, and the endogeneity-versus-causality distinction in the project controls.
 - Added line-ending controls for consistent cross-machine Git behavior.
+- Published the complete portable baseline to the GitHub repository's `main` branch.
 
 ### Added — 2026-12-10
 

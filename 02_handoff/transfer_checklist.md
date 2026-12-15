@@ -7,8 +7,8 @@
 - [x] Preserve the QUANTRISK and BT5101 analyses.
 - [x] Document all previously supplied user directions and methodological boundaries.
 - [x] Add a portable restart guide and validation script.
-- [ ] Confirm the GitHub push completed successfully.
-- [ ] Confirm the remote `main` branch contains the handoff commit.
+- [x] Confirm the GitHub push completed successfully.
+- [x] Confirm the remote `main` branch contains the handoff commit.
 - [ ] Copy the two original academic source folders through an authorized private channel if source-level access is required later.
 - [ ] Copy any uncommitted private enterprise data separately; do not put it in GitHub.
 - [ ] Preserve any local `.env` values through an approved secrets manager, not a file transfer or commit.
