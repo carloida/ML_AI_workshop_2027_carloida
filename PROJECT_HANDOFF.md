@@ -4,6 +4,23 @@ Last updated: **2026-12-15 (Asia/Singapore)**
 
 GitHub destination: `https://github.com/carloida/ML_AI_workshop_2027_carloida`
 
+Direct public reference collections:
+
+- Quantitative Risk Management: `https://github.com/carloida/ML_AI_workshop_2027_carloida/tree/main/01_academic_resources/quantitative_risk_management`
+- Managerial Economics: `https://github.com/carloida/ML_AI_workshop_2027_carloida/tree/main/01_academic_resources/managerial_economics`
+
+To retrieve only one collection instead of the complete repository:
+
+```powershell
+git clone --filter=blob:none --no-checkout https://github.com/carloida/ML_AI_workshop_2027_carloida.git
+Set-Location ML_AI_workshop_2027_carloida
+git sparse-checkout init --cone
+git sparse-checkout set 01_academic_resources/quantitative_risk_management
+git checkout main
+```
+
+Replace the final directory in `git sparse-checkout set` with `01_academic_resources/managerial_economics` when only the managerial-economics references are needed.
+
 Project state: **Phase 0 — Discovery and foundation**
 
 This file is the starting point when the project is opened on another computer. It preserves the project’s purpose, authoritative sources, prior instructions, decisions, current state, limitations, and exact restart sequence.

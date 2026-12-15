@@ -21,6 +21,19 @@ For transfer validation, run:
 powershell -ExecutionPolicy Bypass -File scripts/verify_handoff.ps1
 ```
 
+## Direct academic reference links
+
+These public GitHub links open each academic reference collection independently:
+
+- [Quantitative Risk Management references](https://github.com/carloida/ML_AI_workshop_2027_carloida/tree/main/01_academic_resources/quantitative_risk_management)
+  - [Complete lecture analysis](https://github.com/carloida/ML_AI_workshop_2027_carloida/blob/main/01_academic_resources/quantitative_risk_management/complete_lecture_analysis.md)
+  - [Supporting-materials analysis](https://github.com/carloida/ML_AI_workshop_2027_carloida/blob/main/01_academic_resources/quantitative_risk_management/supporting_materials_analysis.md)
+- [Managerial Economics references](https://github.com/carloida/ML_AI_workshop_2027_carloida/tree/main/01_academic_resources/managerial_economics)
+  - [Complete lecture analysis](https://github.com/carloida/ML_AI_workshop_2027_carloida/blob/main/01_academic_resources/managerial_economics/complete_lecture_analysis.md)
+  - [Supporting-materials analysis](https://github.com/carloida/ML_AI_workshop_2027_carloida/blob/main/01_academic_resources/managerial_economics/supporting_materials_analysis.md)
+
+Git clones and pulls operate on the repository as a whole. To retrieve only one directory on a new computer, use Git sparse checkout as documented in [`PROJECT_HANDOFF.md`](PROJECT_HANDOFF.md).
+
 ## Working principles
 
 - Teach mathematical intuition, implementation, validation, and business meaning together.
