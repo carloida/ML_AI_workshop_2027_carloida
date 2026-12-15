@@ -6,6 +6,8 @@ Source location: `C:\Users\Carlo\Desktop\QUANTRISK`
 
 Review date: 2026-12-10
 
+Detailed references: [complete lecture analysis](complete_lecture_analysis.md) and [supporting-materials analysis](supporting_materials_analysis.md).
+
 ## Authority and interpretation
 
 The user has designated the QUANTRISK lectures as the source of truth for the portfolio component. The workshop topics remain unchanged, but stock options must not be presented as the primary investment vehicle. The source methodology is therefore preserved while the decision universe is broadened from traded securities to enterprise uses of capital.

@@ -23,6 +23,7 @@ Record material decisions, alternatives, rationale, consequences, and supersessi
 | ADR-017 | 2026-12-15 | Accepted | Use `carloida/ML_AI_workshop_2027_carloida` as the canonical portable GitHub repository for project context and future versioned work | Enables a clean laptop transfer and a single shared history for requirements, decisions, analyses, and deliverables |
 | ADR-018 | 2026-12-15 | Accepted | Keep the original QUANTRISK and BT5101 source collections outside GitHub until distribution rights, confidentiality, and repository visibility are confirmed | The committed analyses preserve project continuity while avoiding accidental redistribution of lectures, student work, data, or saved models |
 | ADR-019 | 2026-12-15 | Accepted | Treat endogeneity as a threat to causal interpretation rather than as a synonym for causality | Preserves the conceptual distinction between the causal question and the statistical condition that can bias an observational estimate |
+| ADR-020 | 2026-12-15 | Accepted | Maintain both concise operational source analyses and detailed lecture/supporting-material references for QUANTRISK and BT5101 | The concise files govern workshop computations and translation; the detailed files preserve lecture sequence, assumptions, equations, file-level provenance, and reuse decisions for seamless transfer |
 
 ## Pending decisions
 

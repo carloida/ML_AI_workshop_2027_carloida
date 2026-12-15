@@ -6,6 +6,9 @@ All notable project changes are recorded here. Dates use Asia/Singapore time.
 
 ### Added — 2026-12-15
 
+- Added complete lecture-by-lecture Markdown analyses for all 11 QUANTRISK and 10 BT5101 core lecture decks.
+- Added supporting-material registers covering every substantive file in both source folders, including notebooks, assignments, cases, datasets, spreadsheets, saved portfolio outputs, and serialized-model safety handling.
+- Linked the detailed references into the academic intake, handoff guide, verification script, decisions, dependencies, and deliverables tracker.
 - Added a complete, self-contained project handoff guide for transfer to another laptop.
 - Added external-source inventory, rights/confidentiality controls, and a two-laptop transfer checklist.
 - Added a PowerShell verification script that checks repository controls, master-brief integrity, optional source-folder completeness, and common tracked-secret filenames.

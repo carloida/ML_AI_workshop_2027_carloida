@@ -17,5 +17,7 @@ Subject directories should be created only when the first relevant resource is a
 
 ## Reviewed source sets
 
-- [Quantitative risk management](quantitative_risk_management/source_analysis.md) — portfolio mathematics, enterprise capital allocation, downside risk, and hedging.
-- [Managerial economics](managerial_economics/source_analysis.md) — demand estimation, elasticity, pricing, WTP/WTA, surplus, and ZOPA foundations.
+- **Quantitative risk management:** [operational source analysis](quantitative_risk_management/source_analysis.md), [complete lecture analysis](quantitative_risk_management/complete_lecture_analysis.md), and [supporting-materials register](quantitative_risk_management/supporting_materials_analysis.md).
+- **Managerial economics:** [operational source analysis](managerial_economics/source_analysis.md), [complete lecture analysis](managerial_economics/complete_lecture_analysis.md), and [supporting-materials register](managerial_economics/supporting_materials_analysis.md).
+
+The operational analyses contain the binding workshop translation and computation policy. The complete lecture analyses preserve the teaching sequence, equations, assumptions, examples, and guardrails. The supporting-materials registers account for every substantive source file and state whether it should be adopted, adapted, validated, referenced, or excluded.

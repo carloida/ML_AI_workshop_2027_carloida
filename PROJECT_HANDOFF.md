@@ -45,7 +45,7 @@ Do not silently replace an accepted decision. Record any superseding decision wi
 - Out-of-sample validation, estimation error, robust/shrunk inputs, business constraints, liquidity, and downside-risk limits are core.
 - Options may appear only as optional depth or a justified exposure-specific hedge.
 
-The authoritative interpretation is in [`01_academic_resources/quantitative_risk_management/source_analysis.md`](01_academic_resources/quantitative_risk_management/source_analysis.md).
+The binding operational interpretation is in [`source_analysis.md`](01_academic_resources/quantitative_risk_management/source_analysis.md). The full lecture sequence and every supporting file are documented in [`complete_lecture_analysis.md`](01_academic_resources/quantitative_risk_management/complete_lecture_analysis.md) and [`supporting_materials_analysis.md`](01_academic_resources/quantitative_risk_management/supporting_materials_analysis.md).
 
 ### Managerial-economics workstream
 
@@ -56,7 +56,7 @@ The authoritative interpretation is in [`01_academic_resources/quantitative_risk
 - Never infer a named customer’s WTP from an aggregate market-demand curve without a methodologically valid individual-level design.
 - Never describe an observational price coefficient as causal without a credible identification argument.
 
-The authoritative formulas and workflow are in [`01_academic_resources/managerial_economics/source_analysis.md`](01_academic_resources/managerial_economics/source_analysis.md).
+The binding formulas and workflow are in [`source_analysis.md`](01_academic_resources/managerial_economics/source_analysis.md). The full lecture sequence and every supporting file are documented in [`complete_lecture_analysis.md`](01_academic_resources/managerial_economics/complete_lecture_analysis.md) and [`supporting_materials_analysis.md`](01_academic_resources/managerial_economics/supporting_materials_analysis.md).
 
 ### Endogeneity and causality clarification
 
@@ -103,6 +103,7 @@ Completed or established:
 - Deliverables, dependencies, risks, and decision registers.
 - Complete methodological analysis of the QUANTRISK source set.
 - Complete methodological analysis of the BT5101 managerial-economics lecture sequence.
+- Detailed lecture-by-lecture references for all 21 core decks and file-level reuse registers for all 86 substantive source files.
 - Enterprise-capital-allocation reframing for Practical 4.
 - Demand, elasticity, WTP/WTA, ZOPA, causality/endogeneity, and pricing computation rules for Practical 5.
 - Portable handoff package and source-reconstruction instructions.

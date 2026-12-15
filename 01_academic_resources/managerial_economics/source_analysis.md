@@ -6,6 +6,8 @@ Source location: `C:\Users\Carlo\Desktop\BT5101_managerial_econ`
 
 Reviewed: 2026-12-10
 
+Detailed references: [complete lecture analysis](complete_lecture_analysis.md) and [supporting-materials analysis](supporting_materials_analysis.md).
+
 ## Authority and review scope
 
 The BT5101 lecture sequence is the source of truth for economic definitions, notation, assumptions, and computations used in demand estimation, pricing, willingness to pay, surplus, and the economic foundation of negotiation. The master brief remains authoritative for workshop scope and deliverables.

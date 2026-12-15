@@ -33,7 +33,11 @@ $requiredFiles = @(
     '00_project_management\risk_register.md',
     '00_project_management\deliverables_tracker.md',
     '01_academic_resources\quantitative_risk_management\source_analysis.md',
+    '01_academic_resources\quantitative_risk_management\complete_lecture_analysis.md',
+    '01_academic_resources\quantitative_risk_management\supporting_materials_analysis.md',
     '01_academic_resources\managerial_economics\source_analysis.md',
+    '01_academic_resources\managerial_economics\complete_lecture_analysis.md',
+    '01_academic_resources\managerial_economics\supporting_materials_analysis.md',
     '02_handoff\source_inventory.md',
     '02_handoff\transfer_checklist.md'
 )

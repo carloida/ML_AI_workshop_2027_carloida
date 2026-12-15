@@ -36,6 +36,7 @@ Status values: `Not started`, `In progress`, `Blocked`, `Ready for review`, `Acc
 | D30 | Project deliverables tracker | 0–8 | In progress | Initialized; update after material changes |
 | D31 | Post-workshop reference materials | 6/8 | Not started | Curated, licensed, and mapped to learning outcomes |
 | D32 | Portable project handoff package | 0/8 | Accepted | Published GitHub baseline, complete context guide, source inventory, transfer checklist, and passing verification script |
+| D33 | Complete academic-source reference analyses | 0/1/3/6 | Accepted | Lecture-by-lecture analyses for all 21 core decks plus selective-use registers covering all 86 substantive files in QUANTRISK and BT5101 |
 
 ## Control note
 

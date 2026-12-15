@@ -14,7 +14,7 @@ Original path: `C:\Users\Carlo\Desktop\QUANTRISK`
 - Top-level source groups include weekly lectures, syllabus, assignments, homework/reviewers, lecture notebooks, datasets, and saved portfolio artifacts.
 - Lecture coverage includes risk and credit modeling; logistic regression and payoff decisions; forwards, futures, options, and hedging; neural networks; portfolio theory; estimation error; robust covariance/return estimation; VaR and expected shortfall; tail risk; and integrated risk constraints.
 
-Committed interpretation: [`../01_academic_resources/quantitative_risk_management/source_analysis.md`](../01_academic_resources/quantitative_risk_management/source_analysis.md)
+Committed references: [operational analysis](../01_academic_resources/quantitative_risk_management/source_analysis.md), [complete lecture analysis](../01_academic_resources/quantitative_risk_management/complete_lecture_analysis.md), and [supporting-materials register](../01_academic_resources/quantitative_risk_management/supporting_materials_analysis.md).
 
 ## Managerial economics
 
@@ -27,13 +27,13 @@ Original path: `C:\Users\Carlo\Desktop\BT5101_managerial_econ`
 - Associated lecture implementation notebooks are Lecture 2, Lecture 3, Lecture 4, and Lecture 7.
 - The directory also contains lecture examples, group-project cases, student/project work, homework, datasets, and supplementary causal-inference/pricing references.
 
-Committed interpretation: [`../01_academic_resources/managerial_economics/source_analysis.md`](../01_academic_resources/managerial_economics/source_analysis.md)
+Committed references: [operational analysis](../01_academic_resources/managerial_economics/source_analysis.md), [complete lecture analysis](../01_academic_resources/managerial_economics/complete_lecture_analysis.md), and [supporting-materials register](../01_academic_resources/managerial_economics/supporting_materials_analysis.md).
 
 ## What must be transferred separately
 
 If the next laptop needs to inspect or reuse the original lectures and notebooks, copy both folders through an authorized private channel. Preserve folder names where practical, but the verification script accepts different absolute paths.
 
-The repository is sufficient for project continuity at the planning and methodological-analysis stage. The originals are required only when creating source-specific citations, rechecking lecture wording/figures, validating reusable notebook code, or obtaining permission-cleared teaching extracts.
+The repository is sufficient for project continuity at the planning and methodological-analysis stage. It includes detailed analyses of all core lectures and a reuse decision for every substantive source file. The originals are required only when creating source-specific citations, rechecking lecture wording/figures, validating reusable notebook code, or obtaining permission-cleared teaching extracts.
 
 ## Rights and confidentiality controls
 
