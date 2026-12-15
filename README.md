@@ -2,6 +2,28 @@
 
 Development repository for a rigorous, accessible two-day corporate workshop spanning applied AI, machine learning, intelligent automation, mathematical optimization, portfolio and hedging analytics, managerial economics, and commercial decision science.
 
+The repository now has two connected layers:
+
+- **Project control and source analysis** — the original planning records, academic analyses, handoff notes, and delivery trackers.
+- **Learner-facing workshop materials** — a progressive path, concise module notes, and runnable labs for machine-learning and agentic-AI fundamentals.
+
+## Start here as a learner
+
+1. Read [`03_workshop/README.md`](03_workshop/README.md) for the learning path.
+2. Complete [`03_workshop/module_01_ml_fundamentals.md`](03_workshop/module_01_ml_fundamentals.md).
+3. Run the first lab: `python 04_labs/ml_fundamentals/linear_regression.py`.
+4. Read [`03_workshop/module_02_agentic_ai_fundamentals.md`](03_workshop/module_02_agentic_ai_fundamentals.md).
+5. Run the second lab: `python 04_labs/agentic_ai/agent_workflow.py`.
+
+The examples are deliberately dependency-light and use synthetic data. They make the core ideas inspectable before participants move to notebooks, APIs, dashboards, and enterprise systems.
+
+## Start here as an instructor
+
+1. Read [`PROJECT_HANDOFF.md`](PROJECT_HANDOFF.md) for the current project state.
+2. Review [`03_workshop/learning_path.md`](03_workshop/learning_path.md) to see how the academic material maps to the teaching sequence.
+3. Use [`04_labs/README.md`](04_labs/README.md) to run and facilitate the labs.
+4. Keep deeper source analysis in [`01_academic_resources/`](01_academic_resources/) and project decisions in [`00_project_management/`](00_project_management/).
+
 ## Current status
 
 The project is in **Phase 0 — Discovery and foundation**. The master brief has been captured and the project-control documents have been initialized. Presentation generation, demonstrations, and practical applications have not yet started.
