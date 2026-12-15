@@ -1,0 +1,42 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Generated and local runtime artifacts
+*.log
+*.tmp
+.streamlit/secrets.toml
+data/private/
+data/raw_confidential/
+credentials/
+secrets/
+
+# Model and build artifacts (add explicit exceptions if intentionally versioned)
+*.pkl
+*.joblib
+*.pt
+*.pth
+dist/
+build/
