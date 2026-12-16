@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Minimal Shell Controller: Theme Switch & Plain Monochrome QR Sheet
+   Minimal Shell Controller: Theme Switch & Plain QR Sheet
    ========================================================================== */
 (function () {
   "use strict";

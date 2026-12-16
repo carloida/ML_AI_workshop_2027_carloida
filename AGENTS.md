@@ -21,7 +21,7 @@ Build the workshop progressively from the master brief. Optimize for technical c
 - Prevent data leakage and look-ahead bias in machine-learning and backtesting work.
 - Report solver status and constraint feasibility in optimization work.
 - Do not infer individual WTP or WTA from aggregate demand unless methodologically justified.
-- Preserve the `tercek.me`-inspired monochrome split-grid UI and casual, straightforward first-person instructor voice in `site/` (see `AGENT_INTEROPERABILITY.md` Section 4).
+- Preserve the `tercek.me`-inspired navy split-grid UI and casual, straightforward first-person instructor voice in `site/` (see `AGENT_INTEROPERABILITY.md` Section 4).
 - Use editable presentation elements where practical and verify rendered slides before delivery.
 
 ## Security and data handling

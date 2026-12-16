@@ -46,8 +46,8 @@ Antigravity on the primary workstation runs **Windows PowerShell 5.1**, while Op
 When editing learner-facing prose or the web companion (`site/`), every agent must preserve both the design language and the methodological guardrails:
 
 ### 4.1. Visual Aesthetic (`site/`)
-- **Monochrome `tercek.me` split-grid:** Keep the `1fr / 2.8fr` asymmetric layout (`.split-grid`), left-rail headings, dashed-leader index rows (`.leader-list` / `.leader-dash`), generous margins, and clean light/dark monochrome palette (`#0a0a0a` / `#ffffff` with muted body text).
-- **Zero dashboard clutter:** Do not introduce sticky navbars, colored pill badges, KPI stat-box grids, accordions, or rainbow charts. Interactive charts in `site/labs.html` must remain crisp monochrome `currentColor` ink SVGs with minimal `2px` hairline sliders.
+- **Navy `tercek.me`-inspired split-grid:** Keep the `1fr / 2.8fr` asymmetric layout (`.split-grid`), left-rail headings, dashed-leader index rows (`.leader-list` / `.leader-dash`), generous margins, and restrained light/dark navy palettes (`#f3f7fc` / `#081a30` backgrounds with muted body text; `ADR-024`).
+- **Zero dashboard clutter:** Do not introduce sticky navbars, colored pill badges, KPI stat-box grids, accordions, or rainbow charts. Interactive charts in `site/labs.html` remain crisp `currentColor` SVGs with minimal `2px` hairline sliders.
 
 ### 4.2. Author Voice
 - Write workshop explanations in **Carlo's first-person voice**: casual, grounded, straightforward, and technically sharp (drawing naturally on chemical engineering, Six Sigma process work, and NUS Business Analytics).

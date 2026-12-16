@@ -4,6 +4,11 @@ All notable project changes are recorded here. Dates use Asia/Singapore time.
 
 ## [Unreleased]
 
+### Changed — 2026-12-16 (Navy companion theme)
+
+- Updated both light and dark site palettes to restrained navy tones while retaining the split-grid layout and existing theme switch (`ADR-024`).
+- Added a local Desktop shortcut to the repository's one-click frontend launcher; the shortcut itself is machine-specific and not committed.
+
 ### Clarified — 2026-12-16 (BT5106 before/after lecture versions)
 
 - Compared the Project 1 and Tree/Quiz 1 before/after PDF pairs, recorded their meaningful additions and removals in the Day 1 source analysis, and made the benchmark and validation-selection lessons explicit on the frontend.

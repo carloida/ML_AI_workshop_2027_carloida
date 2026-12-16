@@ -27,6 +27,7 @@ Record material decisions, alternatives, rationale, consequences, and supersessi
 | ADR-021 | 2026-12-15 | Accepted | Provide a zero-backend static multipage companion frontend (`site/`) alongside Python/Streamlit lab assets | Enables instant public internet hosting, mobile/laptop QR-code access during live sessions, interactive math inspection without local setup friction, and transparent gap/readiness tracking |
 | ADR-022 | 2026-12-16 | Accepted | Enforce agent-agnostic repository portability across Antigravity, OpenAI Codex, and Claude Code via `AGENTS.md`, `AGENT_INTEROPERABILITY.md`, and cross-platform `scripts/verify_all.py` | Prevents tool-private chat/artifact lock-in, unifies Windows PowerShell and Linux bash verification, and locks the `tercek.me`-style monochrome UI and first-person author voice across agents |
 | ADR-023 | 2026-12-16 | Accepted | Use the BT5106 source analysis as the Day 1 supervised-learning methodological guide while retaining QUANTRISK and BT5101 authority for Day 2 | Organizes ML instruction around data, loss, structure, constraints and honest validation; original PDFs stay outside GitHub and Practical 3's batch-quality case remains provisional |
+| ADR-024 | 2026-12-16 | Accepted | Use restrained light and dark navy palettes for the static workshop companion while preserving its split-grid editorial layout | User-selected theme supersedes the provisional monochrome palette; keeps text contrast, simple charts, and the existing theme toggle |
 
 ## Pending decisions
 
