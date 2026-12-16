@@ -239,12 +239,6 @@ p a:hover {
   font-size: var(--font-size-xs);
 }
 
-.partner-brand__surface {
-  padding: 0.55rem;
-  background: #fff;
-  border: 1px solid var(--color-border);
-}
-
 .partner-brand img {
   display: block;
   width: 100%;

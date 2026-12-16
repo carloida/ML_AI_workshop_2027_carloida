@@ -2,7 +2,7 @@
 
 A fast, zero-backend, mobile-and-desktop responsive static web companion for the **Applied AI, Business Analytics and Decision Science** two-day corporate workshop.
 
-The Blaine Group of Companies logo appears on all pages. `assets/blaine-group-logo.png` is a transparent web copy prepared from the supplied image; replace it with the official transparent or vector master before final brand sign-off if one is available.
+The Blaine Group of Companies logo appears directly on the page background on all pages, without a logo card. `assets/blaine-group-logo.png` is a transparent web copy prepared from the supplied image; replace it with the official transparent or vector master before final brand sign-off if one is available.
 
 ## Pages
 

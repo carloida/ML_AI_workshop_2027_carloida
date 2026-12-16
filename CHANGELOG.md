@@ -4,6 +4,10 @@ All notable project changes are recorded here. Dates use Asia/Singapore time.
 
 ## [Unreleased]
 
+### Fixed — 2026-12-16 (Transparent Blaine logo placement)
+
+- Removed the logo's white/black presentation surface, padding, and border from all five frontend pages. The transparent PNG now sits directly on the navy or light page background; checked desktop and narrow layouts in both themes.
+
 ### Fixed — 2026-12-16 (Desktop frontend refresh)
 
 - Replaced the shortcut's permissive server reuse with a local preview check that verifies this repository's current `index.html` and no-cache response headers; occupied or stale ports are skipped.
@@ -11,7 +15,7 @@ All notable project changes are recorded here. Dates use Asia/Singapore time.
 
 ### Added — 2026-12-16 (Blaine workshop branding)
 
-- Added the Blaine Group of Companies logo to the left rail of all five frontend pages, on a light surface that keeps the dark wordmark readable in both navy themes and at mobile widths (`ADR-025`).
+- Added the Blaine Group of Companies logo to the left rail of all five frontend pages, with the transparent mark displayed directly on the page background in both themes and at mobile widths (`ADR-025`).
 - Prepared a transparent PNG from the supplied image. This is a web presentation asset; an official vector or transparent master should replace it before final brand approval.
 
 ### Changed — 2026-12-16 (Navy companion theme)
