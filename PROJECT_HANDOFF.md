@@ -90,6 +90,8 @@ Teach this distinction explicitly: **endogeneity is one major reason association
 
 ### Day 1 — Artificial Intelligence and Applied Machine Learning
 
+The BT5106 Foundations of Business Analytics PDF set is now mapped in [`01_academic_resources/foundations_of_business_analytics/source_analysis.md`](01_academic_resources/foundations_of_business_analytics/source_analysis.md). It anchors the supervised-learning sequence in data, loss, structure, constraints, leakage-aware validation, model comparison and decision cost. The 15 originals remain external. The image-heavy quiz has only a topic outline and needs visual review before assessment reuse. Practical 3's batch-quality scenario is provisional until the sponsor selects the process, data and error costs.
+
 The teaching arc covers AI and analytics categories; regression and trees; features and pipelines; evaluation and generalization; transparent versus black-box models; tensors; neural networks and CNNs; gradient descent and backpropagation; transformers, LLMs, agents, and AI-assisted development.
 
 The afternoon practicals are:
@@ -192,7 +194,8 @@ powershell -ExecutionPolicy Bypass -File scripts/verify_handoff.ps1 `
 
 ## 9. Development rules
 
-- Read `AGENTS.md` before making changes.
+- Read `AGENTS.md` and `AGENT_INTEROPERABILITY.md` before making changes (shared across Antigravity, OpenAI Codex, and Claude Code).
+- Run `python scripts/verify_all.py` (works on Linux, macOS, and Windows) before and after material edits, in addition to `scripts/verify_handoff.ps1` when running on Windows PowerShell.
 - Work through the roadmap gates; do not jump straight to final decks or five large applications.
 - Build small, tested, reusable vertical slices.
 - Keep core teaching accessible and move advanced derivations into appendices or reference notebooks.

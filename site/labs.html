@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Interactive Sandboxes — Applied AI &amp; Decision Science</title>
+  <meta name="description" content="Four clean browser-executed mathematical sandboxes: overfitting and defect cutoffs, 3x3 convolution and attention, retained-earnings allocation, and endogenous pricing + ZOPA." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <main class="split-grid">
+    <header class="split-grid__aside">
+      <a href="index.html" class="homelink">← Overview</a>
+      <h1>Sandboxes</h1>
+      <p class="subtitle">Live math, zero backend</p>
+      <div class="meta-dl">
+        <span>4 live models</span>
+        <span>runs in browser</span>
+      </div>
+      <nav class="aside-nav" aria-label="Pages">
+        <a href="index.html">Overview</a>
+        <a href="day1.html">Day 1 — AI &amp; ML</a>
+        <a href="day2.html">Day 2 — Opt &amp; Econ</a>
+        <a href="labs.html" aria-current="page">Interactive Sandboxes</a>
+        <a href="gaps.html">Prep Notes &amp; Gaps</a>
+      </nav>
+    </header>
+
+    <p>
+      Equations don’t really click until you push on them and watch where they break. Every curve, matrix, solver check, and bargaining interval on this page calculates live in your browser—no fake numbers, and every holdout metric stays untouched during fitting.
+    </p>
+
+    <!-- ==================================================================
+         01. Overfitting & Defect Cost Cutoff
+         ================================================================== -->
+    <h2 id="lab-ml">01. Overfitting &amp; Cutoffs</h2>
+    <div class="section-flow">
+      <p>
+        Crank polynomial degree up to 6 or 7 below: training error drops while untouched holdout error blows up because the curve starts chasing sensor noise. Then scroll down to the defect cutoff: whenever shipping a bad batch costs much more than re-checking a flagged one, a default <code>0.50</code> threshold wastes money.
+      </p>
+
+      <div class="sandbox">
+        <div class="controls-grid">
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="ml-degree">Polynomial degree</label><span class="ctrl-val" id="ml-degree-val">deg 2</span></div>
+            <input id="ml-degree" type="range" min="1" max="7" step="1" value="2" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="ml-noise">Sensor noise</label><span class="ctrl-val" id="ml-noise-val">σ = 1.0</span></div>
+            <input id="ml-noise" type="range" min="0.2" max="2.4" step="0.2" value="1.0" />
+          </div>
+        </div>
+
+        <div class="readout-line">
+          <span>train rmse <strong id="ml-train-rmse">—</strong></span>
+          <span>holdout rmse <strong id="ml-test-rmse">—</strong></span>
+          <span>diagnosis <strong id="ml-regime">—</strong></span>
+        </div>
+        <div class="plot-wrap" id="ml-poly-svg"></div>
+
+        <div class="controls-grid" style="margin-top:1.75rem;">
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="ml-thresh">Alert cutoff (τ)</label><span class="ctrl-val" id="ml-thresh-val">τ = 0.50</span></div>
+            <input id="ml-thresh" type="range" min="0.05" max="0.95" step="0.01" value="0.50" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="ml-cfn">Missed defect cost</label><span class="ctrl-val" id="ml-cfn-val">$1200</span></div>
+            <input id="ml-cfn" type="range" min="200" max="2800" step="100" value="1200" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="ml-cfp">False hold cost</label><span class="ctrl-val" id="ml-cfp-val">$150</span></div>
+            <input id="ml-cfp" type="range" min="50" max="800" step="25" value="150" />
+          </div>
+        </div>
+
+        <div class="readout-line">
+          <span>cost at τ <strong id="ml-cost-cur">—</strong></span>
+          <span>optimal τ* <strong id="ml-opt-tau">—</strong></span>
+          <span>prec / rec <strong id="ml-prec-rec">—</strong></span>
+          <span id="ml-cm-summary">—</span>
+        </div>
+        <div class="plot-wrap" id="ml-thresh-svg"></div>
+      </div>
+    </div>
+
+    <!-- ==================================================================
+         02. 3x3 Convolution & Self-Attention
+         ================================================================== -->
+    <h2 id="lab-dl">02. Filters &amp; Attention</h2>
+    <div class="section-flow">
+      <p>
+        Click any square in the <code>4×4</code> output grid to see which <code>3×3</code> patch of pixels produced it. Below that, pick a word from an operational alert to watch scaled dot-product self-attention distribute focus across the sentence—keeping in mind that attention weights show token routing inside one head, not full model reasoning.
+      </p>
+
+      <div class="sandbox">
+        <div class="controls-grid">
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="dl-image">6×6 pixel patch</label></div>
+            <select id="dl-image" class="plain-select">
+              <option value="weld">Vertical weld seam</option>
+              <option value="horiz">Horizontal step edge</option>
+              <option value="pit">Surface pit defect</option>
+            </select>
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="dl-kernel">3×3 filter</label></div>
+            <select id="dl-kernel" class="plain-select">
+              <option value="sobelX">Vertical edge (Sobel-X)</option>
+              <option value="sobelY">Horizontal edge (Sobel-Y)</option>
+              <option value="sharpen">Sharpen</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="num-matrices">
+          <div>
+            <div class="mono" style="font-size:0.75rem;margin-bottom:0.35rem;">input (6×6)</div>
+            <div class="num-grid" id="dl-input-grid" style="grid-template-columns:repeat(6,34px);"></div>
+          </div>
+          <div>
+            <div class="mono" style="font-size:0.75rem;margin-bottom:0.35rem;">kernel (3×3)</div>
+            <div class="num-grid" id="dl-kernel-grid" style="grid-template-columns:repeat(3,34px);"></div>
+          </div>
+          <div>
+            <div class="mono" style="font-size:0.75rem;margin-bottom:0.35rem;color:var(--color-fg);">feature map (click cell)</div>
+            <div class="num-grid" id="dl-output-grid" style="grid-template-columns:repeat(4,34px);"></div>
+          </div>
+        </div>
+        <pre id="dl-conv-math" style="font-size:0.78rem;"></pre>
+
+        <div class="controls-grid" style="margin-top:1.75rem;">
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="dl-query-tok">Query token</label></div>
+            <select id="dl-query-tok" class="plain-select">
+              <option value="0">"Batch"</option>
+              <option value="1">"409"</option>
+              <option value="2" selected>"failed"</option>
+              <option value="3">"viscosity"</option>
+              <option value="4">"spec"</option>
+              <option value="5">"hold"</option>
+            </select>
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="dl-temp">Softmax temperature</label><span class="ctrl-val" id="dl-temp-val">T = 0.65</span></div>
+            <input id="dl-temp" type="range" min="0.25" max="2.0" step="0.05" value="0.65" />
+          </div>
+        </div>
+        <div id="dl-attn-bars"></div>
+      </div>
+    </div>
+
+    <!-- ==================================================================
+         03. Enterprise Capital & FX Hedging
+         ================================================================== -->
+    <h2 id="lab-cap">03. Capital &amp; Hedging</h2>
+    <div class="section-flow">
+      <p>
+        Here we split retained earnings across inventory, packaging capex, working capital, and liquid reserves (no stock options), evaluated strictly on 24 untouched out-of-sample scenarios. Try pushing the cash cushion above 70% or dropping bucket caps to 10% to see the solver explicitly report infeasibility rather than failing silently.
+      </p>
+
+      <div class="sandbox">
+        <div class="controls-grid">
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="cap-budget">Capital budget</label><span class="ctrl-val" id="cap-budget-val">$20M</span></div>
+            <input id="cap-budget" type="range" min="5" max="50" step="5" value="20" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="cap-lambda">Risk aversion</label><span class="ctrl-val" id="cap-lambda-val">λ = 2.5</span></div>
+            <input id="cap-lambda" type="range" min="0.5" max="8.0" step="0.5" value="2.5" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="cap-shrink">Covariance shrinkage</label><span class="ctrl-val" id="cap-shrink-val">40%</span></div>
+            <input id="cap-shrink" type="range" min="0" max="1" step="0.1" value="0.4" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="cap-liq">Min cash cushion</label><span class="ctrl-val" id="cap-liq-val">20%</span></div>
+            <input id="cap-liq" type="range" min="0" max="75" step="5" value="20" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="cap-max">Max project cap</label><span class="ctrl-val" id="cap-max-val">45%</span></div>
+            <input id="cap-max" type="range" min="10" max="100" step="5" value="45" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="cap-hedge">USD forward hedge</label><span class="ctrl-val" id="cap-hedge-val">h = 0.80</span></div>
+            <input id="cap-hedge" type="range" min="0" max="1.2" step="0.1" value="0.8" />
+          </div>
+        </div>
+
+        <div class="readout-line">
+          <span>solver <strong id="cap-solver-status">—</strong></span>
+          <span>holdout mean <strong id="cap-exp-ret">—</strong></span>
+          <span>holdout vol <strong id="cap-vol">—</strong></span>
+          <span>tail ES <strong id="cap-es">—</strong></span>
+        </div>
+
+        <div id="cap-bars" style="margin:1rem 0;"></div>
+        <div class="plot-wrap" id="cap-frontier-svg"></div>
+      </div>
+    </div>
+
+    <!-- ==================================================================
+         04. Endogenous Pricing & Bilateral ZOPA
+         ================================================================== -->
+    <h2 id="lab-econ">04. Pricing &amp; ZOPA</h2>
+    <div class="section-flow">
+      <p>
+        First: structural demand is <code>P(Q) = 180 − 0.15Q</code>. Slide endogeneity <code>ρ</code> up to see how historical demand-shock confounding tricks naive OLS into recommending an overpriced quote, and slide plant capacity <code>K</code> down below 400 units to watch capacity bind. Second: stack cash cost, opportunity cost, and contract risk into your operational walk-away floor (<code>WTA</code>) to check if a positive ZOPA exists.
+      </p>
+
+      <div class="sandbox">
+        <div class="controls-grid">
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="ec-mc">Marginal cost (c)</label><span class="ctrl-val" id="ec-mc-val">$60</span></div>
+            <input id="ec-mc" type="range" min="20" max="120" step="5" value="60" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="ec-cap">Plant capacity (K)</label><span class="ctrl-val" id="ec-cap-val">500 u</span></div>
+            <input id="ec-cap" type="range" min="180" max="700" step="20" value="500" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="ec-price">Your price quote</label><span class="ctrl-val" id="ec-price-val">$120</span></div>
+            <input id="ec-price" type="range" min="35" max="170" step="1" value="120" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="ec-endog">Endogeneity (ρ)</label><span class="ctrl-val" id="ec-endog-val">ρ = 0.45</span></div>
+            <input id="ec-endog" type="range" min="0" max="0.8" step="0.05" value="0.45" />
+          </div>
+        </div>
+
+        <div class="readout-line">
+          <span>causal P* <strong id="ec-opt-p">—</strong></span>
+          <span>profit <strong id="ec-profit">—</strong></span>
+          <span>elasticity |ε| <strong id="ec-elast">—</strong></span>
+          <span>biased OLS <strong id="ec-naive-bias">—</strong></span>
+        </div>
+        <div class="plot-wrap" id="ec-pricing-svg"></div>
+        <p id="ec-extrap-warn" style="font-size:0.85rem;color:var(--color-fg);"></p>
+
+        <hr class="hairline" />
+
+        <div class="controls-grid">
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="zopa-wtp">Buyer max WTP</label><span class="ctrl-val" id="zopa-wtp-val">$145</span></div>
+            <input id="zopa-wtp" type="range" min="60" max="200" step="5" value="145" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="zopa-price">Proposed price</label><span class="ctrl-val" id="zopa-price-val">$125</span></div>
+            <input id="zopa-price" type="range" min="60" max="200" step="5" value="125" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="zopa-cash">Cash cost</label><span class="ctrl-val" id="zopa-cash-val">$70</span></div>
+            <input id="zopa-cash" type="range" min="30" max="130" step="5" value="70" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="zopa-opp">Opportunity cost</label><span class="ctrl-val" id="zopa-opp-val">$25</span></div>
+            <input id="zopa-opp" type="range" min="0" max="70" step="5" value="25" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="zopa-risk">Contract risk cost</label><span class="ctrl-val" id="zopa-risk-val">$10</span></div>
+            <input id="zopa-risk" type="range" min="0" max="45" step="5" value="10" />
+          </div>
+          <div class="ctrl">
+            <div class="ctrl-head"><label for="zopa-unc">Estimate noise</label><span class="ctrl-val" id="zopa-unc-val">±10%</span></div>
+            <input id="zopa-unc" type="range" min="0" max="30" step="5" value="10" />
+          </div>
+        </div>
+
+        <div class="readout-line">
+          <span>our WTA <strong id="zopa-wta-total">—</strong></span>
+          <span>ZOPA <strong id="zopa-range">—</strong></span>
+          <span>surplus <strong id="zopa-surplus-split">—</strong></span>
+          <span>Pr(deal) <strong id="zopa-prob">—</strong></span>
+        </div>
+        <div class="plot-wrap" id="zopa-svg"></div>
+        <p id="zopa-verdict" style="font-size:0.9rem;color:var(--color-fg);"></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="split-grid footer">
+    <div>
+      <p>Interactive Sandboxes · Client-side mathematical verification</p>
+      <div class="footer-tools">
+        <a href="day2.html" class="text-btn">← day 2</a>
+        <a href="gaps.html" class="text-btn">prep notes &amp; gaps →</a>
+        <button type="button" class="text-btn" data-action="open-qr">qr code</button>
+        <button type="button" class="text-btn" data-action="toggle-theme">dark mode</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/qr.js"></script>
+  <script src="assets/site.js"></script>
+  <script src="assets/simulators.js"></script>
+</body>
+</html>

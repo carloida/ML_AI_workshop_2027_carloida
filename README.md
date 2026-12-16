@@ -4,7 +4,8 @@ Development repository for a rigorous, accessible two-day corporate workshop spa
 
 The repository now has two connected layers:
 
-- **Project control and source analysis** — the original planning records, academic analyses, handoff notes, and delivery trackers.
+- **Project control and source analysis** — the original planning records, academic analyses, handoff notes, Day 1–2 workshop plan & gap analysis ([`00_project_management/workshop_plan_and_gap_analysis.md`](00_project_management/workshop_plan_and_gap_analysis.md)), and delivery trackers.
+- **Interactive multipage web companion ([`site/`](site/README.md))** — a zero-backend, QR-shareable multipage web portal covering the Overview, Day 1 & Day 2 module plans, four live mathematical & decision simulators, and the interactive Gap & Readiness checklist.
 - **Learner-facing workshop materials** — a progressive path, concise module notes, and runnable labs for machine-learning and agentic-AI fundamentals.
 
 ## Start here as a learner

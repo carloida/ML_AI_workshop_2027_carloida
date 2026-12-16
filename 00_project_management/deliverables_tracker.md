@@ -4,13 +4,13 @@ Status values: `Not started`, `In progress`, `Blocked`, `Ready for review`, `Acc
 
 | ID | Deliverable | Phase | Status | Acceptance evidence / next milestone |
 |---:|---|---:|---|---|
-| D01 | Complete two-day curriculum | 1 | In progress | Baseline created; approve outcomes and topic depth |
-| D02 | Detailed workshop schedule | 1/7 | In progress | Baseline created; validate in timed dry runs |
+| D01 | Complete two-day curriculum | 1 | Ready for review | Detailed Day 1–2 module blueprint and 6-question cards drafted in `00_project_management/workshop_plan_and_gap_analysis.md` and `site/` |
+| D02 | Detailed workshop schedule | 1/7 | Ready for review | Timed session blueprint + pacing gap mitigations drafted; validate in dry runs |
 | D03 | Two editable PowerPoint presentations | 5 | Not started | Rendered and inspected Day 1 and Day 2 PPTX plus sources |
 | D04 | Slide-by-slide storyboards | 1 | Not started | Approved narrative, visuals, notes, timing, and practical links |
 | D05 | Instructor speaker notes | 5 | Not started | Complete notes mapped to every core slide |
 | D06 | Mathematical explanations and derivations | 3/5 | Not started | Reviewed equations, assumptions, notation, and examples |
-| D07 | Interactive mathematical demonstrations | 3 | Not started | Runnable catalog with instructions and tests |
+| D07 | Interactive mathematical demonstrations | 3 | In progress | 4 client-side browser simulators live in `site/labs.html`; Python demonstration library next |
 | D08 | Python-generated visualizations | 3/5 | Not started | Reproducible sources and exported assets |
 | D09 | Technical architecture diagrams | 1/4 | Not started | Editable and technically reviewed diagrams |
 | D10 | Business-process workflow diagrams | 1/4 | Not started | Approved current/future-state workflows |
@@ -36,7 +36,8 @@ Status values: `Not started`, `In progress`, `Blocked`, `Ready for review`, `Acc
 | D30 | Project deliverables tracker | 0–8 | In progress | Initialized; update after material changes |
 | D31 | Post-workshop reference materials | 6/8 | Not started | Curated, licensed, and mapped to learning outcomes |
 | D32 | Portable project handoff package | 0/8 | Accepted | Published GitHub baseline, complete context guide, source inventory, transfer checklist, and passing verification script |
-| D33 | Complete academic-source reference analyses | 0/1/3/6 | Accepted | Lecture-by-lecture analyses for all 21 core decks plus selective-use registers covering all 86 substantive files in QUANTRISK and BT5101 |
+| D33 | Complete academic-source reference analyses | 0/1/3/6 | In progress | QUANTRISK/BT5101 analyses accepted; BT5106's 15 PDFs mapped to Day 1 ML with page references and practical implications. Image-based quiz and other Day 1 topics remain. |
+| D34 | Public-ready multipage workshop companion & gap explorer | 0/1/3 | Ready for review | Static multipage web portal (`site/`) with Day 1–2 plans, 4 live math simulators, 9-gap readiness tracker, ISO QR SVG generator, and full-viewport responsive layout pass |
 
 ## Control note
 

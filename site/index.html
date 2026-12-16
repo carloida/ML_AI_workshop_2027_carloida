@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Applied AI, Analytics &amp; Decision Science — Workshop Notes</title>
+  <meta name="description" content="A two-day practical field guide on machine learning, governed AI agents, capital allocation, and pricing decisions." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <main class="split-grid">
+    <aside class="split-grid__aside">
+      <h1>Applied AI &amp; Decision Science</h1>
+      <p class="subtitle">Two-day corporate workshop notes</p>
+      <nav class="aside-nav" aria-label="Pages">
+        <a href="index.html" aria-current="page">Overview</a>
+        <a href="day1.html">Day 1 — AI &amp; ML</a>
+        <a href="day2.html">Day 2 — Opt &amp; Econ</a>
+        <a href="labs.html">Interactive Sandboxes</a>
+        <a href="gaps.html">Prep Notes &amp; Gaps</a>
+      </nav>
+    </aside>
+
+    <p>
+      Hi—I put this two-day workshop together for colleagues at my former company. Most corporate AI trainings fall into one of two traps: either they bury you in academic proofs you will never touch on Monday morning, or they show flashy chatbot demos that break the moment they meet an actual company spreadsheet.
+    </p>
+    <p>
+      We’re going to take the middle path. Coming from chemical engineering, Six Sigma process work, and graduate business analytics at NUS, what I actually care about is <strong>how the math works in plain English</strong>, where people quietly get burned in real operations, and how you can use coding assistants like <code>Codex</code> and <code>Claude Code</code> to build working tools without blindly trusting what they spit out.
+    </p>
+    <p>
+      <strong>Day 1</strong> covers how computers find patterns in tables, images, and text—and how to wire up spreadsheets, databases, and bounded AI agents safely. <strong>Day 2</strong> moves from predicting to deciding: allocating retained earnings across inventory, capex, and cash cushions, hedging FX risk, estimating true price sensitivity, and knowing your walk-away numbers before you negotiate.
+    </p>
+
+    <h2>Day 1</h2>
+    <ul class="leader-list">
+      <li class="leader-row">
+        <a class="leader-link" href="day1.html#ml-decision-spine">
+          <span class="leader-title">Data, Loss, Structure &amp; Constraint</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">BT5106 ML spine</span>
+          <span class="leader-time">Day 1</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="day1.html#rules-vs-ml">
+          <span class="leader-title">Rules, ML, LLMs &amp; When Not to Use AI</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Analytics map</span>
+          <span class="leader-time">08:30</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="day1.html#regression-trees">
+          <span class="leader-title">Regression, Decision Trees &amp; Boosting</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Tabular models</span>
+          <span class="leader-time">08:40</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="day1.html#features-honesty">
+          <span class="leader-title">Features, Leakage &amp; Cost-Based Cutoffs</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Honest evaluation</span>
+          <span class="leader-time">09:05</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="day1.html#glass-black-box">
+          <span class="leader-title">Glass-Box vs. Black-Box Models &amp; SHAP</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Explainability</span>
+          <span class="leader-time">09:45</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="day1.html#tensors-vision">
+          <span class="leader-title">Tensors, Neural Nets &amp; 3×3 CNN Filters</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Visual patterns</span>
+          <span class="leader-time">10:15</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="day1.html#how-models-learn">
+          <span class="leader-title">Gradient Descent, Backprop &amp; Frozen Inference</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">How training works</span>
+          <span class="leader-time">11:00</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="day1.html#llms-agents">
+          <span class="leader-title">Transformers, Bounded Agents &amp; Coding with AI</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Codex &amp; Claude Code</span>
+          <span class="leader-time">11:20</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="day1.html#day1-builds">
+          <span class="leader-title">Practicals 1–3: Excel-to-BI, Email Agent &amp; ML App</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">3 × 75m labs</span>
+          <span class="leader-time">13:00</span>
+        </a>
+      </li>
+    </ul>
+
+    <h2>Day 2</h2>
+    <ul class="leader-list">
+      <li class="leader-row">
+        <a class="leader-link" href="day2.html#optimization">
+          <span class="leader-title">From Predicting to Deciding (Optimization)</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Feasibility &amp; bounds</span>
+          <span class="leader-time">08:30</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="day2.html#company-capital">
+          <span class="leader-title">Allocating Company Capital (Not Stock Options)</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Inventory, capex, cash</span>
+          <span class="leader-time">09:00</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="day2.html#risk-hedging">
+          <span class="leader-title">Out-of-Sample Risk, Shrinkage &amp; FX Hedging</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Expected shortfall</span>
+          <span class="leader-time">09:30</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="day2.html#demand-endogeneity">
+          <span class="leader-title">Demand Curves, Elasticity &amp; the Endogeneity Trap</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Causal pricing</span>
+          <span class="leader-time">10:15</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="day2.html#wtp-wta-zopa">
+          <span class="leader-title">WTP, Real Walk-Away Floors (WTA) &amp; ZOPA</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Negotiation math</span>
+          <span class="leader-time">10:45</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="day2.html#profit-pricing">
+          <span class="leader-title">Profit Optimization When Capacity Binds</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">MR = MC &amp; limits</span>
+          <span class="leader-time">11:35</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="day2.html#day2-builds">
+          <span class="leader-title">Practicals 4 &amp; 5 + Team Decision Blueprint</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Capital, pricing &amp; ZOPA</span>
+          <span class="leader-time">13:00</span>
+        </a>
+      </li>
+    </ul>
+
+    <h2>Sandboxes</h2>
+    <ul class="leader-list">
+      <li class="leader-row">
+        <a class="leader-link" href="labs.html#lab-ml">
+          <span class="leader-title">Overfitting &amp; Defect Cost Cutoff</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Train vs. holdout</span>
+          <span class="leader-time">Lab 01</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="labs.html#lab-dl">
+          <span class="leader-title">3×3 Convolution Filter &amp; Token Self-Attention</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Pixels &amp; tokens</span>
+          <span class="leader-time">Lab 02</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="labs.html#lab-cap">
+          <span class="leader-title">Retained-Earnings Optimizer &amp; USD Forward Hedge</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">QUANTRISK QP</span>
+          <span class="leader-time">Lab 03</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="labs.html#lab-econ">
+          <span class="leader-title">Endogenous Pricing Bias &amp; Bilateral ZOPA</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">BT5101 economics</span>
+          <span class="leader-time">Lab 04</span>
+        </a>
+      </li>
+    </ul>
+
+    <h2>Prep &amp; Gaps</h2>
+    <ul class="leader-list">
+      <li class="leader-row">
+        <a class="leader-link" href="gaps.html#honest-gaps">
+          <span class="leader-title">9 Delivery Gaps I’m Tracking Right Now</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Pacing, stack &amp; data</span>
+          <span class="leader-time">Audit</span>
+        </a>
+      </li>
+      <li class="leader-row">
+        <a class="leader-link" href="gaps.html#company-checklist">
+          <span class="leader-title">10 Open Company &amp; IT Questions Before Lock</span>
+          <span class="leader-dash"></span>
+          <span class="leader-right">Interactive checklist</span>
+          <span class="leader-time">Phase 0</span>
+        </a>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="split-grid footer">
+    <div>
+      <p>Applied AI, Business Analytics &amp; Decision Science · Two-Day Workshop</p>
+      <p>Written for clear thinking, honest validation, and real operational problems.</p>
+      <div class="footer-tools">
+        <button type="button" class="text-btn" data-action="open-qr">qr code</button>
+        <button type="button" class="text-btn" data-action="toggle-theme">dark mode</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/qr.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>

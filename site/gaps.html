@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Prep Notes &amp; Open Gaps — Workshop Build Log</title>
+  <meta name="description" content="Honest instructor build log: what is finished, the 9 delivery gaps left to close, and the 10 company/IT questions before final lock." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <main class="split-grid">
+    <header class="split-grid__aside">
+      <a href="index.html" class="homelink">← Overview</a>
+      <h1>Prep &amp; Gaps</h1>
+      <p class="subtitle">Honest build status &amp; open checks</p>
+      <div class="meta-dl">
+        <span>Phase 0 → 1</span>
+        <span>9 gaps tracked</span>
+        <span id="intake-count-meta">0 / 10 confirmed</span>
+      </div>
+      <nav class="aside-nav" aria-label="Pages">
+        <a href="index.html">Overview</a>
+        <a href="day1.html">Day 1 — AI &amp; ML</a>
+        <a href="day2.html">Day 2 — Opt &amp; Econ</a>
+        <a href="labs.html">Interactive Sandboxes</a>
+        <a href="gaps.html" aria-current="page">Prep Notes &amp; Gaps</a>
+      </nav>
+    </header>
+
+    <p>
+      This page is my honest working checklist before taking the workshop live. The master curriculum, two-day timing budget, and the full mathematical rulebooks for capital allocation (NUS QUANTRISK) and pricing/negotiation (NUS BT5101) are locked. Below are the actual gaps still standing between this blueprint and a smooth two-day run.
+    </p>
+
+    <h2 id="honest-gaps">9 Real Gaps</h2>
+    <div class="section-flow">
+      <p>
+        <strong>1. Day 1 morning is packed tight.</strong> Eleven topics share 195 morning minutes, with six blocks sitting at 15–20 minutes and zero transition buffer. <em>Fix:</em> cap every 15-minute block at one equation, one live visual, and one operational story (~6–8 slides), keeping SVM, PCA, Isolation Forest, and heavy calculus proofs strictly in optional reference notes.
+      </p>
+      <p>
+        <strong>2. Coding-agent onboarding needs more breathing room.</strong> Right now Codex and Claude Code share a single 20-minute slot at 11:40 AM with Agentic AI, right before everyone builds five apps. <em>Fix:</em> open Practical 1 at 1:00 PM with a 10-minute live instructor walkthrough and give every afternoon lab a one-page <code>inspect → plan → build → verify</code> prompt sheet.
+      </p>
+      <p>
+        <strong>3. Afternoon stack-switching friction on Day 1.</strong> Going from PostgreSQL + Power BI (1:00 PM) to n8n + Email + LLM APIs (2:15 PM) to Scikit-learn + LightGBM + SHAP + Streamlit (3:45 PM) will stall for 30 minutes if anyone hits an install error. <em>Fix:</em> ship pre-baked <code>starter/</code>, <code>checkpoint/</code>, and <code>completed/</code> folders plus zero-install offline fallbacks.
+      </p>
+      <p>
+        <strong>4. Full Python repositories for Practicals 1–5 aren’t built yet.</strong> We currently have two clean dependency-free starter scripts in <code>04_labs/</code> plus the browser sandboxes here. <em>Fix:</em> build the five full vertical application slices next in Phases 3–4 once the lab delivery mode is chosen.
+      </p>
+      <p>
+        <strong>5. Unified synthetic company datasets are still needed.</strong> Real company files take time to clear legal/IT sanitization. <em>Fix:</em> write one deterministic Python data generator for a single synthetic manufacturer—covering an Excel ops tracker, a 25-email inbox (with two prompt-injection traps), batch-defect logs, inventory/capex/FX scenarios, and endogenous invoice records with known true elasticities.
+      </p>
+      <p>
+        <strong>6. Corporate IT and data permissions are still open.</strong> Laptop admin rights, Postgres ports, Power BI Desktop installs, n8n hosting, and API key budgets aren’t confirmed yet. <em>Fix:</em> close the 10-question checklist below in one sponsor meeting rather than chasing answers piecemeal.
+      </p>
+      <p>
+        <strong>7. Day 1 academic summary sheets.</strong> Day 2 has exhaustive committed lecture analyses (86 files mapped across QUANTRISK and BT5101); Day 1 still needs matching concise reference and notation sheets for CNNs, transformers, and MCP.
+      </p>
+      <p>
+        <strong>8. Slide storyboards and editable PowerPoint decks.</strong> Deliberately held until the curriculum narrative is approved so we don’t regenerate 150 slides twice. Storyboards come next, then programmatic 16:9 <code>.pptx</code> generation.
+      </p>
+      <p>
+        <strong>9. Day 1 closing wrap &amp; participant pre-flight check.</strong> Day 2 has a 30-minute closing clinic while Day 1 ends inside Practical 3—so I’m reserving 4:50–5:00 PM on Day 1 to connect prediction directly to Day 2 optimization, plus adding a 5-minute pre-workshop environment check script.
+      </p>
+    </div>
+
+    <h2 id="company-checklist">10 Company Checks</h2>
+    <div class="section-flow">
+      <p>
+        Things to confirm with the company sponsor and IT before locking final lab setups (ticks save locally in your browser):
+      </p>
+
+      <div class="plain-checks" id="intake-list"></div>
+
+      <div style="margin-top:1.25rem;display:flex;gap:1.25rem;">
+        <button type="button" class="text-btn" id="copy-intake">copy checklist as markdown</button>
+        <button type="button" class="text-btn" id="reset-intake">reset ticks</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="split-grid footer">
+    <div>
+      <p>Prep Notes &amp; Open Gaps · Phase 0 → Phase 1 Gate</p>
+      <div class="footer-tools">
+        <a href="index.html" class="text-btn">← overview</a>
+        <button type="button" class="text-btn" data-action="open-qr">qr code</button>
+        <button type="button" class="text-btn" data-action="toggle-theme">dark mode</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/qr.js"></script>
+  <script src="assets/site.js"></script>
+  <script>
+    (function () {
+      const ITEMS = [
+        "Cohort size, job mix, and comfort level beyond Excel",
+        "Exact workshop dates, room setup, and in-person vs. hybrid format",
+        "Laptop admin rights, local ports, and Python package install policy",
+        "Lab mode: guided checkpoints (recommended) vs. scratch build vs. demo",
+        "Sanitized company Excel workbook (Practical 1) and ML table (Practical 3)",
+        "Power BI Desktop & PostgreSQL availability (or SQLite/Python BI fallback)",
+        "n8n access, sandbox mailbox rules & OpenAI/Anthropic API budget (Practical 2)",
+        "Capital budget, inventory/capex candidates, cash floor & FX exposure (Practical 4)",
+        "Historical sales/cost logs & credible price-identification path (Practical 5)",
+        "Company PowerPoint template, fonts, and logo guidelines"
+      ];
+
+      const KEY = "workshop_plain_checks_v2";
+      let saved = {};
+      try {
+        saved = JSON.parse(localStorage.getItem(KEY) || "{}");
+      } catch (_) {
+        saved = {};
+      }
+
+      const box = document.getElementById("intake-list");
+      const meta = document.getElementById("intake-count-meta");
+
+      function render() {
+        let count = 0;
+        box.innerHTML = ITEMS.map((text, idx) => {
+          const on = Boolean(saved[idx]);
+          if (on) count++;
+          return `
+            <label class="plain-check ${on ? "done" : ""}">
+              <input type="checkbox" data-idx="${idx}" ${on ? "checked" : ""} />
+              <span>${text}</span>
+            </label>
+          `;
+        }).join("");
+        meta.textContent = `${count} / ${ITEMS.length} confirmed`;
+
+        box.querySelectorAll("[data-idx]").forEach((cb) => {
+          cb.addEventListener("change", (e) => {
+            saved[e.currentTarget.getAttribute("data-idx")] = e.currentTarget.checked;
+            localStorage.setItem(KEY, JSON.stringify(saved));
+            render();
+          });
+        });
+      }
+
+      document.getElementById("reset-intake").addEventListener("click", () => {
+        saved = {};
+        localStorage.removeItem(KEY);
+        render();
+      });
+
+      document.getElementById("copy-intake").addEventListener("click", async (e) => {
+        const btn = e.currentTarget;
+        const md = ITEMS.map((t, i) => `- [${saved[i] ? "x" : " "}] ${t}`).join("\n");
+        try {
+          await navigator.clipboard.writeText(md);
+          btn.textContent = "copied";
+          setTimeout(() => (btn.textContent = "copy checklist as markdown"), 1400);
+        } catch (_) {}
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

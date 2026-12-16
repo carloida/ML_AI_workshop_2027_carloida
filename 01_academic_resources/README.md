@@ -17,6 +17,7 @@ Subject directories should be created only when the first relevant resource is a
 
 ## Reviewed source sets
 
+- **Foundations of Business Analytics (BT5106):** [Day 1 ML source analysis and workshop translation](foundations_of_business_analytics/source_analysis.md). The 15 original PDFs are kept outside GitHub; the image-based quiz needs separate visual review before reuse.
 - **Quantitative risk management:** [operational source analysis](quantitative_risk_management/source_analysis.md), [complete lecture analysis](quantitative_risk_management/complete_lecture_analysis.md), and [supporting-materials register](quantitative_risk_management/supporting_materials_analysis.md).
 - **Managerial economics:** [operational source analysis](managerial_economics/source_analysis.md), [complete lecture analysis](managerial_economics/complete_lecture_analysis.md), and [supporting-materials register](managerial_economics/supporting_materials_analysis.md).
 

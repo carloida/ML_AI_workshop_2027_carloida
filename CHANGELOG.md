@@ -4,6 +4,31 @@ All notable project changes are recorded here. Dates use Asia/Singapore time.
 
 ## [Unreleased]
 
+### Added — 2026-12-16 (BT5106 machine-learning context)
+
+- Analyzed the 15 PDFs in the external BT5106 folder and added a page-referenced Day 1 source analysis covering data, business loss, model structure, constraints, validation, tree ensembles, classification, and interpretability. Kept the original PDFs outside GitHub and flagged the image-based quiz for visual review.
+- Mapped the sequence to Day 1 modules, Practicals 1–3, and Day 2 decision bridges; added a provisional synthetic batch-quality Practical 3 design and updated the web companion's ML narrative.
+- Updated the academic-resource index, deliverables tracker, and Practical 3 source/data dependencies.
+
+### Fixed — 2026-12-16 (Frontend viewport and responsive layout)
+
+- Removed the narrow body max-width that left the outer browser viewport on the default background instead of the workshop color.
+- Made the document and frontend surface fill the viewport while retaining a readable centered split-grid content width.
+- Added shrink and wrapping rules to schedule links so long titles and timing metadata do not clip at responsive breakpoints.
+
+### Added — 2026-12-16 (Antigravity & OpenAI Codex Cross-Agent Portability)
+
+- Added [`AGENT_INTEROPERABILITY.md`](AGENT_INTEROPERABILITY.md) establishing the shared repo-state-over-chat-state architecture, authority precedence, cross-OS rules, UI/voice contract, and handoff checklist across Antigravity, OpenAI Codex, and Claude Code.
+- Linked `AGENT_INTEROPERABILITY.md` into `AGENTS.md`, `CLAUDE.md`, and `PROJECT_HANDOFF.md`, and extended `.gitattributes` to normalize `.html`, `.css`, `.js`, and `.json` line endings across Windows and Linux agent containers.
+- Added dependency-free cross-platform `scripts/verify_all.py` so Linux/macOS Codex environments and Windows Antigravity environments run identical SHA-256, secret-scan, Python lab, and `site/` HTML/DOM/schedule checks (`ADR-022`).
+
+### Added — 2026-12-15 (Workshop Plan, Gap Audit & Multipage Web Companion)
+
+- Drafted the comprehensive two-day workshop plan and nine-point gap analysis (`00_project_management/workshop_plan_and_gap_analysis.md`) aligned with the Master Brief, QUANTRISK, and BT5101 computation rules.
+- Built a zero-backend, deployable multipage web companion (`site/index.html`, `site/day1.html`, `site/day2.html`, `site/labs.html`, `site/gaps.html`) designed around a monochrome `1fr / 3fr` split-grid and dashed-leader aesthetic inspired by `tercek.me`, written in direct first-person instructor prose with a standards-compliant ISO/IEC 18004 client-side QR Code SVG generator.
+- Implemented four browser-executed mathematical simulators (`site/assets/simulators.js`) covering train-vs-holdout polynomial generalization, payoff-optimal classification thresholding, 3×3 sliding convolution, scaled dot-product self-attention, constrained QUANTRISK enterprise capital allocation with solver feasibility and FX hedging, and BT5101 causal demand, constrained pricing, operational WTA, and bilateral ZOPA.
+- Recorded `ADR-021` and updated `deliverables_tracker.md` (`D01`, `D02`, `D07`, `D34`).
+
 ### Added — 2026-12-15
 
 - Added separate public GitHub navigation links and sparse-checkout instructions for the Quantitative Risk Management and Managerial Economics reference collections.

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Day 2 — Optimization, Capital Allocation &amp; Managerial Economics</title>
+  <meta name="description" content="Day 2 field guide grounded in NUS QUANTRISK and BT5101: constrained optimization, enterprise capital allocation, FX hedging, causal demand, pricing, and bilateral ZOPA." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <main class="split-grid">
+    <header class="split-grid__aside">
+      <a href="index.html" class="homelink">← Overview</a>
+      <h1>Day 2</h1>
+      <p class="subtitle">Optimization, Capital &amp; Pricing</p>
+      <div class="meta-dl">
+        <span>08:30 – 17:00</span>
+        <span>QUANTRISK &amp; BT5101</span>
+        <span>195m morning · 225m afternoon</span>
+      </div>
+      <nav class="aside-nav" aria-label="Pages">
+        <a href="index.html">Overview</a>
+        <a href="day1.html">Day 1 — AI &amp; ML</a>
+        <a href="day2.html" aria-current="page">Day 2 — Opt &amp; Econ</a>
+        <a href="labs.html">Interactive Sandboxes</a>
+        <a href="gaps.html">Prep Notes &amp; Gaps</a>
+      </nav>
+    </header>
+
+    <p>
+      Day 1 taught us how to predict outcomes. Day 2 is about <strong>making optimal commitments when money, plant capacity, and information are limited</strong>. The material here draws directly from two of my favorite graduate sequences at NUS—Quantitative Risk Management and Managerial Economics—translated out of Wall Street jargon into actual operating company decisions.
+    </p>
+
+    <h2>Schedule</h2>
+    <ul class="leader-list">
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Mathematical Optimization Fundamentals</span><span class="leader-dash"></span><span class="leader-right">30m</span><span class="leader-time">08:30–09:00</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Enterprise Capital Allocation &amp; Risk</span><span class="leader-dash"></span><span class="leader-right">30m</span><span class="leader-time">09:00–09:30</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Robust Frontiers, Downside Risk &amp; Hedging</span><span class="leader-dash"></span><span class="leader-right">30m</span><span class="leader-time">09:30–10:00</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-right">Morning Break (15m)</span><span class="leader-dash"></span><span class="leader-time">10:00–10:15</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Causal Demand Estimation &amp; Elasticity</span><span class="leader-dash"></span><span class="leader-right">30m</span><span class="leader-time">10:15–10:45</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">WTP, Operational WTA &amp; Economic Surplus</span><span class="leader-dash"></span><span class="leader-right">30m</span><span class="leader-time">10:45–11:15</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">ZOPA &amp; Negotiation Economics</span><span class="leader-dash"></span><span class="leader-right">20m</span><span class="leader-time">11:15–11:35</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Constrained Pricing &amp; Profit Optimization</span><span class="leader-dash"></span><span class="leader-right">25m</span><span class="leader-time">11:35–12:00</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-right">Lunch (60m)</span><span class="leader-dash"></span><span class="leader-time">12:00–13:00</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Practical 4 — Enterprise Capital &amp; Risk Hedging</span><span class="leader-dash"></span><span class="leader-right">90m</span><span class="leader-time">13:00–14:30</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-right">Afternoon Break (15m)</span><span class="leader-dash"></span><span class="leader-time">14:30–14:45</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Practical 5A — Causal Demand &amp; Pricing</span><span class="leader-dash"></span><span class="leader-right">60m</span><span class="leader-time">14:45–15:45</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Practical 5B — WTP, WTA &amp; ZOPA Simulator</span><span class="leader-dash"></span><span class="leader-right">45m</span><span class="leader-time">15:45–16:30</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Final Synthesis &amp; Departmental Pilot Blueprint</span><span class="leader-dash"></span><span class="leader-right">30m</span><span class="leader-time">16:30–17:00</span></div></li>
+    </ul>
+
+    <h2 id="optimization">Optimization</h2>
+    <div class="section-flow">
+      <p>
+        On Day 1, gradient descent optimized internal <em>model parameters</em> to shrink prediction error. In operations research, we optimize actual <strong>business decision variables</strong>—how many tons to order, which capex project to fund, what price to quote—to maximize an objective inside a fenced-off feasible region of budget, capacity, and service constraints.
+      </p>
+      <p>
+        Whether a problem is linear (LP), mixed-integer (MILP, when you can’t build 0.37 of a packaging line), or convex quadratic (QP), two habits are non-negotiable: always surface the <strong>solver status</strong> (did it actually converge to an optimum, or did conflicting rules make the problem infeasible?), and always inspect which constraints are tight against their limits.
+      </p>
+    </div>
+
+    <h2 id="company-capital">Company Capital</h2>
+    <div class="section-flow">
+      <p>
+        Most people meet Markowitz portfolio theory as a stock-picking exercise. For an operating business, we don’t sit around trading stock options with company cash—our real question is <strong>how to allocate retained earnings across inventory purchases, capital expenditure projects, bank/treasury liquidity, and approved investments</strong>.
+      </p>
+      <pre>Expected Value:  E[R_p] = wᵀμ
+Combined Risk:   Var(R_p) = wᵀΣw     subject to  1ᵀw = 1,  w ≥ 0,  w_liquid ≥ L_min</pre>
+      <p>
+        Notice that <code>wᵀμ</code> and <code>wᵀΣw</code> use the exact vector and matrix math we saw on Day 1. Even though inventory and capex aren’t traded tickers (and you must never model an illiquid capex build as if you could day-trade out of it), their cash flows still move together under shared macro shocks—a demand slump, a supplier bottleneck, or a peso/dollar swing. Diversification comes from those off-diagonal covariances in <code>Σ</code>, not simply funding more projects.
+      </p>
+    </div>
+
+    <h2 id="risk-hedging">Risk &amp; Hedging</h2>
+    <div class="section-flow">
+      <p>
+        Here is the catch that standard finance textbooks gloss over: expected returns and covariances estimated from short business histories are noisy. If you feed raw plug-in estimates into an unconstrained optimizer, it acts like an <em>error maximizer</em>—betting 90% of your budget on whichever project happened to look lucky in-sample, then underperforming a simple equal split out-of-sample.
+      </p>
+      <p>
+        To make capital optimization work in reality, we build robustness directly into the model: shrink noisy covariances, cap individual commitments, enforce a hard <strong>minimum cash cushion</strong>, validate on untouched holdout scenarios without look-ahead bias, and measure tail pain using <strong>Expected Shortfall</strong> (the average loss across the worst 5–10% of scenarios, which behaves far more consistently than a single VaR cutoff).
+      </p>
+      <blockquote>
+        Diversification spreads capital across imperfectly correlated bets. Hedging is surgical: you take an offsetting forward or futures position (<code>h* = Cov(ΔS, ΔF) / Var(ΔF)</code>) to cancel a specific USD or commodity exposure—trading away upside on that factor plus forward cost to protect operating margin.
+      </blockquote>
+      <p>
+        Test both shrinkage and solver infeasibility live in <a href="labs.html#lab-cap">Sandbox 03</a>.
+      </p>
+    </div>
+
+    <h2 id="demand-endogeneity">Demand &amp; Endogeneity</h2>
+    <div class="section-flow">
+      <p>
+        In the second half of the morning, we reconnect Day 1 regression to commercial pricing. Suppose we write linear inverse demand as <code>P(Q) = A − BQ</code> (or direct demand <code>Q = α + βP + γ'X + ε</code>) and measure local own-price elasticity magnitude as:
+      </p>
+      <pre>ε(P) = −D'(P) · (P / D(P))</pre>
+      <p>
+        Why can’t you just run ordinary least squares on last year’s invoices and call the slope causal? Because historical prices weren’t set by a coin flip. Sales managers raise prices when demand is booming and slash prices when inventory piles up or promotions run simultaneously. That hidden correlation between price and unobserved demand shocks is <strong>endogeneity</strong>.
+      </p>
+      <p>
+        It’s important to keep the words straight: <em>causality</em> is the business question (“if we deliberately raise price 10% tomorrow, how much volume do we lose?”), while <em>endogeneity</em> is the statistical contamination that makes naive observational regression give the wrong answer. Whenever pricing policy is on the line, we need a credible identification design—a controlled A/B offer test, a valid cost-shifter instrument (IV/2SLS), or a clean natural rollout comparison (DID).
+      </p>
+    </div>
+
+    <h2 id="wtp-wta-zopa">WTP, WTA &amp; ZOPA</h2>
+    <div class="section-flow">
+      <p>
+        For one specific deal—fixed product spec, volume, delivery date, and risk terms—a buyer has a maximum reservation price (<strong>WTP</strong>) and we as the seller have a minimum walk-away floor (<strong>WTA</strong>). Two rules save teams from expensive commercial mistakes:
+      </p>
+      <p>
+        First, <strong>never read a named customer’s WTP off an aggregate market demand curve</strong>. Market demand adds quantities horizontally across buyers; knowing the 400th unit clears at $120 tells you nothing about whether Acme Corp is buyer #12 or buyer #390 without customer-level evidence.
+      </p>
+      <p>
+        Second, don’t confuse your walk-away floor with average accounting cost. Sunk overhead doesn’t change with the deal, while displaced capacity does. Operationally:
+      </p>
+      <pre>WTA_seller = incremental cash cost + opportunity cost (displaced alternative margin) + contract risk cost
+ZOPA       = [WTA_seller, WTP_buyer]   if and only if   WTP_buyer ≥ WTA_seller</pre>
+      <p>
+        At any agreed price <code>p</code> inside the ZOPA, buyer surplus is <code>WTP − p</code>, seller surplus is <code>p − WTA</code>, and total gains from trade are <code>WTP − WTA</code>. Price just splits the pie. And if <code>WTP &lt; WTA</code>, there is <strong>no positive ZOPA</strong>—never “split the difference” into a money-losing midpoint; either walk away or change non-price terms (lead time, volume, payment schedule) to move the bounds.
+      </p>
+    </div>
+
+    <h2 id="profit-pricing">Profit Pricing</h2>
+    <div class="section-flow">
+      <p>
+        Chasing maximum sales volume, maximum top-line revenue (<code>MR = 0</code>), and maximum contribution profit (<code>MR = MC</code>) give three very different prices. Under linear inverse demand <code>P(Q) = A − BQ</code> and constant marginal cost <code>c</code>, setting marginal revenue <code>A − 2BQ = c</code> gives the unconstrained interior candidate <code>Q* = (A − c)/(2B)</code> and <code>P* = (A + c)/2</code>.
+      </p>
+      <p>
+        In an actual plant, that formula is only step one: you still have to check whether <code>Q*</code> hits a physical capacity ceiling <code>K</code>, minimum order quantities, or segment boundaries, and you must flag any candidate price that wanders outside the price range actually supported by your data. Play with both endogenous OLS bias and ZOPA bargaining in <a href="labs.html#lab-econ">Sandbox 04</a>.
+      </p>
+    </div>
+
+    <h2 id="day2-builds">Afternoon Builds</h2>
+    <div class="section-flow">
+      <h3>4. Enterprise Capital Allocation &amp; Risk Hedging <span class="topic-time">13:00–14:30 · 90m</span></h3>
+      <p>
+        Starting from a manual equal-split baseline, we use Python (SciPy/CVXPY) with Codex/Claude Code to allocate a fixed retained-earnings pool across inventory lots, candidate capex projects, and liquid bank reserves. We compare naive plug-in weights against shrunk, bounded allocations on untouched holdout scenarios, enforce an Expected Shortfall and cash-reserve floor, verify solver status, and test whether a USD forward hedge reduces net cash-flow pain after hedge costs.
+      </p>
+
+      <h3>5A &amp; 5B. Causal Demand, Pricing &amp; Bilateral ZOPA Suite <span class="topic-time">14:45–16:30 · 105m</span></h3>
+      <p>
+        In <strong>5A (60m)</strong>, we audit transaction records, diagnose endogenous pricing bias against an identified causal specification, compute local elasticities with uncertainty bands, and find the capacity-constrained profit-maximizing price. In <strong>5B (45m)</strong>, we build an interactive negotiation calculator matching buyer WTP against our operational WTA stack, testing deal feasibility and reservation-price uncertainty.
+      </p>
+
+      <h3>Closing Synthesis — Departmental Pilot Blueprint <span class="topic-time">16:30–17:00 · 30m</span></h3>
+      <p>
+        Instead of ending with generic Q&amp;A, each group picks one real workflow from their own department and maps out a one-page 30-day pilot: the concrete decision, the simplest valid analytical method, what data/identification is required, how Codex or Claude Code will scaffold it, how they’ll test for leakage or bias, and where the human approval gate sits.
+      </p>
+      <p>
+        Try the math yourself in <a href="labs.html">Interactive Sandboxes →</a> or inspect <a href="gaps.html">Prep Notes &amp; Open Gaps →</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="split-grid footer">
+    <div>
+      <p>Day 2 · Optimization, Enterprise Capital &amp; Managerial Economics</p>
+      <div class="footer-tools">
+        <a href="day1.html" class="text-btn">← day 1</a>
+        <a href="labs.html" class="text-btn">sandboxes →</a>
+        <button type="button" class="text-btn" data-action="open-qr">qr code</button>
+        <button type="button" class="text-btn" data-action="toggle-theme">dark mode</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/qr.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Day 1 — AI, Machine Learning &amp; Governed Agents</title>
+  <meta name="description" content="Day 1 field guide: regression, trees, leakage-free pipelines, tensors, CNNs, transformers, bounded agents, and three practical enterprise builds." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <main class="split-grid">
+    <header class="split-grid__aside">
+      <a href="index.html" class="homelink">← Overview</a>
+      <h1>Day 1</h1>
+      <p class="subtitle">AI, Machine Learning &amp; Governed Agents</p>
+      <div class="meta-dl">
+        <span>08:30 – 17:00</span>
+        <span>195m morning concepts</span>
+        <span>225m afternoon builds</span>
+      </div>
+      <nav class="aside-nav" aria-label="Pages">
+        <a href="index.html">Overview</a>
+        <a href="day1.html" aria-current="page">Day 1 — AI &amp; ML</a>
+        <a href="day2.html">Day 2 — Opt &amp; Econ</a>
+        <a href="labs.html">Interactive Sandboxes</a>
+        <a href="gaps.html">Prep Notes &amp; Gaps</a>
+      </nav>
+    </header>
+
+    <p>
+      Day 1 moves fast on purpose, especially in the morning. You don’t need to memorize derivations—my goal is to strip away the mystique around machine learning, deep learning, and LLMs so you see the simple numerical mechanics underneath. Once you see how inputs turn into predictions (and how easily a careless setup lies to you), the afternoon builds with Codex and Claude Code become much easier to steer.
+    </p>
+
+    <h2>Schedule</h2>
+    <ul class="leader-list">
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">AI &amp; Enterprise Analytics Landscape</span><span class="leader-dash"></span><span class="leader-right">10m</span><span class="leader-time">08:30–08:40</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Regression &amp; Tree-Based Models</span><span class="leader-dash"></span><span class="leader-right">25m</span><span class="leader-time">08:40–09:05</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Feature Engineering &amp; ML Pipelines</span><span class="leader-dash"></span><span class="leader-right">20m</span><span class="leader-time">09:05–09:25</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Evaluation Metrics, Thresholds &amp; Generalization</span><span class="leader-dash"></span><span class="leader-right">20m</span><span class="leader-time">09:25–09:45</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Glass-Box vs. Black-Box Models &amp; SHAP</span><span class="leader-dash"></span><span class="leader-right">15m</span><span class="leader-time">09:45–10:00</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-right">Morning Break (15m)</span><span class="leader-dash"></span><span class="leader-time">10:00–10:15</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Tensors &amp; Numerical Representation</span><span class="leader-dash"></span><span class="leader-right">15m</span><span class="leader-time">10:15–10:30</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Artificial Neural Networks</span><span class="leader-dash"></span><span class="leader-right">15m</span><span class="leader-time">10:30–10:45</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">CNNs &amp; Visual Pattern Recognition</span><span class="leader-dash"></span><span class="leader-right">15m</span><span class="leader-time">10:45–11:00</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Gradient Descent &amp; Backpropagation</span><span class="leader-dash"></span><span class="leader-right">20m</span><span class="leader-time">11:00–11:20</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Transformers &amp; Large Language Models</span><span class="leader-dash"></span><span class="leader-right">20m</span><span class="leader-time">11:20–11:40</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Bounded Agentic AI &amp; Coding with AI</span><span class="leader-dash"></span><span class="leader-right">20m</span><span class="leader-time">11:40–12:00</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-right">Lunch (60m)</span><span class="leader-dash"></span><span class="leader-time">12:00–13:00</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Practical 1 — Excel to PostgreSQL &amp; Power BI</span><span class="leader-dash"></span><span class="leader-right">75m</span><span class="leader-time">13:00–14:15</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Practical 2 — Agentic Email Intelligence Assistant</span><span class="leader-dash"></span><span class="leader-right">75m</span><span class="leader-time">14:15–15:30</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-right">Afternoon Break (15m)</span><span class="leader-dash"></span><span class="leader-time">15:30–15:45</span></div></li>
+      <li class="leader-row"><div class="leader-main"><span class="leader-title">Practical 3 — End-to-End Machine Learning App</span><span class="leader-dash"></span><span class="leader-right">75m</span><span class="leader-time">15:45–17:00</span></div></li>
+    </ul>
+
+    <h2 id="rules-vs-ml">Rules vs. ML</h2>
+    <div class="section-flow">
+      <p>
+        Before writing a line of Python, ask what question you’re actually trying to answer. If you need to know last week’s plant yield (<em>descriptive</em>) or which line caused a dip (<em>diagnostic</em>), clean SQL and Power BI will beat an LLM every day of the week—cheaper, faster, and 100% repeatable.
+      </p>
+      <p>
+        <strong>Machine learning</strong> earns its keep when the rule is too messy to write by hand, so you let an algorithm estimate a mapping from historical examples (<em>predictive</em>: “will this order ship late?”). <strong>Mathematical optimization</strong> comes next on Day 2 when you have to pick the best feasible action under limits (<em>prescriptive</em>). And <strong>agentic AI</strong> is simply wrapping a language model inside a controlled loop with typed tools so it can triage unstructured work—never an excuse to skip basic data hygiene.
+      </p>
+    </div>
+
+    <h2 id="regression-trees">Regression &amp; Trees</h2>
+    <div class="section-flow">
+      <p>
+        Most tabular business problems come down to two families of models: smooth equations and decision trees. Simple linear regression fits a line <code>ŷ = β₀ + β₁x</code> by choosing the intercept and slope that minimize the sum of squared vertical misses (residuals) across your training rows. Despite the name, <strong>logistic regression</strong> is actually for classification—it passes that weighted sum through an S-curve so you get a clean probability between 0 and 1.
+      </p>
+      <p>
+        <strong>Decision trees</strong> work completely differently: they play 20 Questions with your columns (“is temperature &gt; 185°C?”), splitting the data into purer and purer boxes. One deep tree easily memorizes noise, so in practice we use ensembles:
+      </p>
+      <pre>Random Forest (Bagging)    → train many independent trees on resampled data, average them to calm down variance.
+Gradient Boosting / LightGBM → build trees one after another, where each new tree targets the errors left behind by the previous ones.</pre>
+      <p>
+        <em>Where teams get burned:</em> linear models happily extrapolate straight lines into nonsense outside your historical range, while deep tree ensembles don’t extrapolate trends well at all. (We keep secondary methods like K-means, PCA, and Isolation Forest in the optional reference notes so we don’t rush the core morning.)
+      </p>
+    </div>
+
+    <h2 id="features-honesty">Features &amp; Honesty</h2>
+    <div class="section-flow">
+      <p>
+        In almost every operational project I’ve worked on, <strong>better domain features beat a fancier model</strong>. A raw timestamp like <code>2026-11-04 14:22</code> means very little to a model until you turn it into elapsed hours since last maintenance, shift load, or a 7-day rolling vibration delta.
+      </p>
+      <p>
+        The single fastest way to fool yourself in machine learning is <strong>data leakage</strong>—accidentally feeding the model a column that wouldn’t exist yet at the moment you have to make the real decision, or computing averages/scalers across the whole dataset before splitting. Everything that learns from data (imputers, encoders, scalers, and the model itself) belongs inside one Scikit-learn <code>Pipeline</code> fitted strictly on the training split, with time-ordered records split chronologically so the future never leaks into the past.
+      </p>
+      <blockquote>
+        A 96% accuracy score on a factory line with a 4% defect rate is worthless—a sticky note that says “every batch is fine” gets 96%. What matters is the dollar cost of a missed defect versus a false hold.
+      </blockquote>
+      <p>
+        You can play with polynomial overfitting and cost-optimal probability cutoffs directly in <a href="labs.html#lab-ml">Sandbox 01</a>.
+      </p>
+    </div>
+
+    <h2 id="glass-black-box">Glass vs. Black Box</h2>
+    <div class="section-flow">
+      <p>
+        People often assume complex “black-box” models (like gradient boosting or deep nets) are always more accurate than “glass-box” models (like linear/logistic regression or shallow trees), or that black boxes have no real math inside. Neither is true. Every operation inside a boosted ensemble or neural net is exact math—it’s just that thousands of interacting parameters are hard for a human to hold in their head at once.
+      </p>
+      <p>
+        On structured business tables, always fit a glass-box baseline first. If LightGBM genuinely wins on untouched holdout data, use permutation importance and <strong>SHAP</strong> to inspect which features pushed an individual prediction up or down—remembering that SHAP explains what <em>the model</em> leaned on, not real-world cause and effect.
+      </p>
+    </div>
+
+    <h2 id="tensors-vision">Tensors &amp; Vision</h2>
+    <div class="section-flow">
+      <p>
+        Before talking about deep learning, it helps to demystify the word <strong>tensor</strong>. For practical engineering, a tensor is just a grid of numbers with a defined shape (axes):
+      </p>
+      <pre>Scalar   ()               → one temperature reading: 184.2
+Vector   (10,)            → ten sensor readings from one batch
+Matrix   (224, 224)       → one grayscale inspection image (pixels 0–255)
+Rank-3   (224, 224, 3)    → one colour RGB image, or (batch, tokens, embedding) in an LLM
+Rank-4   (32, 224, 224, 3) → a batch of 32 RGB images processed together</pre>
+      <p>
+        An artificial neuron takes an input vector, multiplies by weights, adds a bias (<code>z = wᵀx + b</code>—literally linear regression), and passes it through a simple nonlinear switch like <code>ReLU(z) = max(0, z)</code>. Stack layers of those and the network can bend decision boundaries around messy patterns.
+      </p>
+      <p>
+        In a <strong>Convolutional Neural Network (CNN)</strong>, instead of wiring every pixel to every neuron, we slide a tiny <code>3×3</code> weight grid (a kernel) across the image, multiplying and adding element by element to produce a feature map. Classic image processing uses hand-written kernels for vertical or horizontal edges; a CNN starts with random <code>3×3</code> numbers and learns the best defect-spotting filters automatically from labeled examples. Try clicking through the exact arithmetic in <a href="labs.html#lab-dl">Sandbox 02</a>.
+      </p>
+    </div>
+
+    <h2 id="how-models-learn">How Models Learn</h2>
+    <div class="section-flow">
+      <p>
+        How does a regression, CNN, or transformer actually figure out millions of weights? We measure how wrong its current predictions are with a <strong>loss function</strong> (like mean squared error or cross-entropy), and treat training as rolling downhill on that error landscape:
+      </p>
+      <pre>θ_new = θ_old − η · ∇L(θ_old)</pre>
+      <p>
+        Two distinct steps happen every iteration, and it’s worth keeping them separate: <strong>backpropagation</strong> uses the calculus chain rule backward through the network to compute the gradient <code>∇L</code> (which way is uphill for each weight), and the <strong>optimizer</strong> (like SGD or Adam) takes a step <code>η</code> in the opposite direction.
+      </p>
+      <p>
+        One crucial distinction for everyday work: <strong>training is not inference</strong>. When you send a prompt to ChatGPT or Claude during normal work, its billions of weights are completely frozen—it is running one forward pass over your context window, not retraining itself on your chat.
+      </p>
+    </div>
+
+    <h2 id="llms-agents">LLMs &amp; Safe Agents</h2>
+    <div class="section-flow">
+      <p>
+        Older sequence models read text one word at a time and struggled to hold long-range context. The 2017 transformer breakthrough (<em>Attention Is All You Need</em>) converts subword tokens into embedding vectors and uses <strong>scaled dot-product self-attention</strong> so every token can weigh which earlier tokens matter most in parallel:
+      </p>
+      <pre>Attention(Q, K, V) = softmax( QKᵀ / √d_k ) V</pre>
+      <p>
+        Because base LLMs are trained to predict the most plausible next token, plausibility is their native currency—not factual truth (which is why hallucinations happen). In enterprise work, we ground them with retrieved source documents (<strong>RAG</strong>), strict JSON schemas, and external tool calls (increasingly standardized through protocols like <strong>MCP</strong>).
+      </p>
+      <p>
+        Not every script that calls an LLM is “agentic.” A real agent runs an <code>observe → plan → call permitted tool → check</code> loop. In a company setting, you never want unrestricted autonomy—you want tight guardrails: treat external text (like incoming emails) as untrusted data so prompt injections can’t hijack your tools, keep database access read-only by default, and require a human click before anything irreversible happens outside.
+      </p>
+      <p>
+        That same discipline is how we’ll drive <strong>Codex</strong> and <strong>Claude Code</strong> all afternoon: ask the agent to inspect existing files first, write a short plan before touching code, build one small testable slice at a time, and check the business math independently—because code that runs without an error message can still calculate the wrong KPI.
+      </p>
+    </div>
+
+    <h2 id="ml-decision-spine">ML Decision Spine</h2>
+    <div class="section-flow">
+      <p>
+        I use four questions from NUS BT5106 Foundations of Business Analytics to keep the ML work honest: <strong>What data are available when we decide? What does each mistake cost? What model structure can learn the pattern? What constraint keeps it from chasing noise?</strong> That is the thread connecting regression, trees, regularization, validation, and our afternoon build.
+      </p>
+      <p>
+        For a provisional batch-quality example, the row is one batch at the start of a shift. We can use sensor, recipe, and maintenance readings already known then. We cannot use the final quality disposition or a later rework code. I compare the current rule with a regularized logistic model, a shallow tree, and one ensemble on the same chronological split. I choose the alert threshold using the cost of missed defects and needless holds on validation data, then touch the final test period once.
+      </p>
+      <p>
+        The practical output is a small decision-support screen: predicted risk, proposed review action, the assumed cost trade-off, baseline comparison, calibration and error counts, and one explanation with its limits. A SHAP contribution explains the fitted prediction under its assumptions; it is not a root-cause finding. The business scenario and company data still need sponsor approval, so the build starts with clearly labeled synthetic records.
+      </p>
+    </div>
+
+    <h2 id="day1-builds">Afternoon Builds</h2>
+    <div class="section-flow">
+      <h3>1. Excel to Automated Business Intelligence <span class="topic-time">13:00–14:15 · 75m</span></h3>
+      <p>
+        We take a real, formula-heavy operational Excel workbook, map out what is manual input versus calculated logic, normalize it into a clean PostgreSQL schema (using pgAdmin as our admin view into the database server), run a repeatable Python ETL script that reconciles row counts and totals against the original sheet, and wire Power BI directly to reporting views with clean DAX measures.
+      </p>
+
+      <h3>2. Agentic Email Intelligence Assistant <span class="topic-time">14:15–15:30 · 75m</span></h3>
+      <p>
+        Using n8n (or our offline local sandbox inbox), we build an assistant that reads messy project threads, extracts typed <code>ACTION</code>, <code>DECISION</code>, and <code>INFORMATION</code> items without inventing missing deadlines, separates <strong>priority</strong> (how urgent/important something is) from <strong>precedence</strong> (which lower-profile prerequisite blocks everything else), survives a planted prompt-injection email, and queues draft replies for human approval—with auto-send disabled.
+      </p>
+
+      <h3>3. End-to-End Machine Learning Application <span class="topic-time">15:45–17:00 · 75m</span></h3>
+      <p>
+        Starting from a synthetic dataset until company data are approved, we audit columns against decision time to strip out leakage, split chronologically, and fit a unified Scikit-learn pipeline comparing the current rule, regularized logistic regression, a shallow tree, and one tree ensemble. We choose model and cost-aware threshold on validation data, evaluate once on untouched test data, and present a small decision-support screen with calibrated risk, confusion counts, cost comparison, and honest explanation limits. The 75-minute participant path uses prepared starter and checkpoint files; advanced SHAP and deployment remain extensions until a timed dry run proves they fit. We close the last ten minutes by asking: <em>now that we have a prediction, how do we optimize the actual decision tomorrow morning?</em>
+      </p>
+      <p>
+        Continue to <a href="day2.html">Day 2 — Optimization, Capital &amp; Pricing →</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="split-grid footer">
+    <div>
+      <p>Day 1 · AI, Applied Machine Learning &amp; Governed Agents</p>
+      <div class="footer-tools">
+        <a href="day2.html" class="text-btn">next: day 2 →</a>
+        <button type="button" class="text-btn" data-action="open-qr">qr code</button>
+        <button type="button" class="text-btn" data-action="toggle-theme">dark mode</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/qr.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>
