@@ -4,6 +4,11 @@ All notable project changes are recorded here. Dates use Asia/Singapore time.
 
 ## [Unreleased]
 
+### Fixed — 2026-12-16 (Desktop frontend refresh)
+
+- Replaced the shortcut's permissive server reuse with a local preview check that verifies this repository's current `index.html` and no-cache response headers; occupied or stale ports are skipped.
+- Added a dependency-free local preview server that sends `Cache-Control: no-store`, and made each shortcut launch open a fresh URL. Restarted the old port-8080 server and verified the live page and logo asset.
+
 ### Added — 2026-12-16 (Blaine workshop branding)
 
 - Added the Blaine Group of Companies logo to the left rail of all five frontend pages, on a light surface that keeps the dark wordmark readable in both navy themes and at mobile widths (`ADR-025`).

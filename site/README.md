@@ -28,7 +28,7 @@ Then visit `http://localhost:8080`.
 
 ### One-click Windows launch
 
-Double-click [`Start Workshop Frontend.cmd`](../Start%20Workshop%20Frontend.cmd) in the repository root. It starts a local Python server, opens the site in your default browser, and reuses the existing server if the shortcut is clicked again. There is no compile or build step.
+Double-click [`Start Workshop Frontend.cmd`](../Start%20Workshop%20Frontend.cmd) in the repository root, or the **Blaine Workshop Frontend** Desktop shortcut. It starts the local Python preview server, opens a fresh page in your default browser, and reuses the server only when it serves the current repository files. Preview responses disable browser caching. There is no compile or build step.
 
 ## Deploying to the Internet & Sharing via QR Code
 
