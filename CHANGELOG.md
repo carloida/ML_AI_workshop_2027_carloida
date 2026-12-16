@@ -4,6 +4,10 @@ All notable project changes are recorded here. Dates use Asia/Singapore time.
 
 ## [Unreleased]
 
+### Clarified — 2026-12-16 (BT5106 before/after lecture versions)
+
+- Compared the Project 1 and Tree/Quiz 1 before/after PDF pairs, recorded their meaningful additions and removals in the Day 1 source analysis, and made the benchmark and validation-selection lessons explicit on the frontend.
+
 ### Added — 2026-12-16 (BT5106 machine-learning context)
 
 - Analyzed the 15 PDFs in the external BT5106 folder and added a page-referenced Day 1 source analysis covering data, business loss, model structure, constraints, validation, tree ensembles, classification, and interpretability. Kept the original PDFs outside GitHub and flagged the image-based quiz for visual review.

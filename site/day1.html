@@ -164,6 +164,9 @@ Rank-4   (32, 224, 224, 3) → a batch of 32 RGB images processed together</pre>
       <p>
         The practical output is a small decision-support screen: predicted risk, proposed review action, the assumed cost trade-off, baseline comparison, calibration and error counts, and one explanation with its limits. A SHAP contribution explains the fitted prediction under its assumptions; it is not a root-cause finding. The business scenario and company data still need sponsor approval, so the build starts with clearly labeled synthetic records.
       </p>
+      <p>
+        One after-class BT5106 reminder matters here: a low error score means little until I compare it with a simple current-rule benchmark and ask whether the improvement changes the operating decision. I use validation data to choose features, model settings, and the alert threshold; repeated trials can make the winning validation score look better than it really is. The final test period stays sealed until those choices are fixed.
+      </p>
     </div>
 
     <h2 id="day1-builds">Afternoon Builds</h2>

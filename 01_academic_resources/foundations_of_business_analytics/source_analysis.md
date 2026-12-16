@@ -30,6 +30,17 @@ The workshop should translate this into one running manufacturing example: at th
 
 The lecture set skips numbered sessions 10–11 in this folder. Do not infer that those topics were covered from the available PDFs. The project/quiz artifacts are supplemental, and the job description is contextual rather than instructional evidence.
 
+## What changed in the before/after lecture pairs
+
+These are revisions of the same sessions, not separate modules. The comparison below uses extracted slide text and PDF page numbering; visual-only edits may not appear in text extraction.
+
+| Pair | Material after-class changes | Effect on this workshop |
+|---|---|---|
+| Project 1 (86 pages before, 85 after) | The after-class deck removes a brief optional mathematical aside and a two-page invoice-dispute cross-validation example. It expands the explanation of scaling important LASSO features and when that prior knowledge helps (around pp. 20–26). It adds detail to the Bitcoin naive benchmark, a further product-level loss/KPI example, and labels benchmark and project-failure material as isolated topics (around pp. 50–57). Validation/test and rolling-window portfolio concepts remain in both versions. | Keep feature scaling as a carefully validated optional extension; teach a simple benchmark and the business decision KPI in the core path. Do not require the removed invoice example. |
+| Tree and Quiz 1 (88 pages before, 90 after) | The after-class deck adds a recap slide on benchmarks, causal association, and KPI mismatch (p. 12), expands nearest-neighbor/kernel intuition (around pp. 16–20), adds an explicit two-feature tree split example (p. 41), and fills in explanations or answers in several quiz-review slides (especially pp. 75–89). The main tree-construction and bias/variance sequence remains the same. | Use the explicit split-by-loss example in the core lesson. Keep KNN/kernel and detailed quiz answers as optional instructor reference. Reinforce benchmark and association-versus-causation checks. |
+
+Across both pairs, the after-class versions mainly clarify examples and add review answers. They do **not** change the central Data + Loss + Structure + Constraint framework or justify a different Practical 3 architecture. The site summarizes the teaching implications; it does not display a slide-by-slide version history.
+
 ## Theoretical spine for the workshop
 
 ### 1. Start with data and deployment time
