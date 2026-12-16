@@ -4,6 +4,11 @@ All notable project changes are recorded here. Dates use Asia/Singapore time.
 
 ## [Unreleased]
 
+### Added — 2026-12-16 (Blaine workshop branding)
+
+- Added the Blaine Group of Companies logo to the left rail of all five frontend pages, on a light surface that keeps the dark wordmark readable in both navy themes and at mobile widths (`ADR-025`).
+- Prepared a transparent PNG from the supplied image. This is a web presentation asset; an official vector or transparent master should replace it before final brand approval.
+
 ### Changed — 2026-12-16 (Navy companion theme)
 
 - Updated both light and dark site palettes to restrained navy tones while retaining the split-grid layout and existing theme switch (`ADR-024`).

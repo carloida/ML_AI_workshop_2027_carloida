@@ -227,6 +227,30 @@ p a:hover {
 }
 
 /* Left Rail Details */
+.partner-brand {
+  width: min(100%, 23rem);
+  margin-bottom: 1.5rem;
+}
+
+.partner-brand figcaption {
+  margin-bottom: 0.35rem;
+  color: var(--color-fg-muted);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+}
+
+.partner-brand__surface {
+  padding: 0.55rem;
+  background: #fff;
+  border: 1px solid var(--color-border);
+}
+
+.partner-brand img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .subtitle {
   color: var(--color-fg-muted);
   font-size: var(--font-size-sm);

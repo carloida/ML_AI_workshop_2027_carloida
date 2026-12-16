@@ -37,7 +37,7 @@ Status values: `Not started`, `In progress`, `Blocked`, `Ready for review`, `Acc
 | D31 | Post-workshop reference materials | 6/8 | Not started | Curated, licensed, and mapped to learning outcomes |
 | D32 | Portable project handoff package | 0/8 | Accepted | Published GitHub baseline, complete context guide, source inventory, transfer checklist, and passing verification script |
 | D33 | Complete academic-source reference analyses | 0/1/3/6 | In progress | QUANTRISK/BT5101 analyses accepted; BT5106's 15 PDFs mapped to Day 1 ML with page references and practical implications. Image-based quiz and other Day 1 topics remain. |
-| D34 | Public-ready multipage workshop companion & gap explorer | 0/1/3 | Ready for review | Static multipage web portal (`site/`) with Day 1–2 plans, 4 live math simulators, 9-gap readiness tracker, ISO QR SVG generator, full-viewport responsive layout, and navy light/dark theme; visual review remains |
+| D34 | Public-ready multipage workshop companion & gap explorer | 0/1/3 | Ready for review | Static multipage web portal (`site/`) with Day 1–2 plans, 4 live math simulators, 9-gap readiness tracker, ISO QR SVG generator, full-viewport responsive layout, navy light/dark theme, and Blaine logo across all pages; official logo master and final visual review remain |
 
 ## Control note
 

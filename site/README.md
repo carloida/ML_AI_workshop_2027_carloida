@@ -2,6 +2,8 @@
 
 A fast, zero-backend, mobile-and-desktop responsive static web companion for the **Applied AI, Business Analytics and Decision Science** two-day corporate workshop.
 
+The Blaine Group of Companies logo appears on all pages. `assets/blaine-group-logo.png` is a transparent web copy prepared from the supplied image; replace it with the official transparent or vector master before final brand sign-off if one is available.
+
 ## Pages
 
 - [`index.html`](index.html) — Executive Overview, Interactive Business Decision → Method Matcher, Two-Day Arc, and Cross-Day Mathematical Continuity Bridges.
